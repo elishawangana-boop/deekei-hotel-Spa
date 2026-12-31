@@ -1,0 +1,2733 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!--
+    CLIENT PREVIEW FOR DEEKEI HOTEL & SPA (Prepared by EW Digital Labs)
+    IMPORTANT: When reusing this site for another business, update the static
+    <title>, meta description, Open Graph tags, theme-color, and the commented
+    JSON-LD block below to match the values in the CONFIG object near the bottom
+    of this file.
+  -->
+  <title>Deekei Hotel &amp; Spa — Dining, Events &amp; Hospitality in Mukuyu, Murang'a</title>
+  <meta
+    name="description"
+    content="Preview website for Deekei Hotel & Spa in Mukuyu, Mukuyu Market, Murang'a. Browse the sample menu, build a WhatsApp order, and request table, event, or spa enquiries."
+  />
+  <meta name="theme-color" content="#0C0E17" />
+  <!-- Demo preview only: change to "index, follow" before live launch -->
+  <meta name="robots" content="noindex, nofollow" />
+
+  <!-- Open Graph (add og:url and og:image once the live domain and verified photos are added) -->
+  <meta property="og:title" content="Deekei Hotel &amp; Spa — Mukuyu, Murang'a" />
+  <meta
+    property="og:description"
+    content="Local dining, hospitality, group gatherings, and easy WhatsApp ordering in Mukuyu, Murang'a, Kenya."
+  />
+  <meta property="og:type" content="website" />
+
+  <!--
+    JSON-LD Structured Data (DISABLED FOR DEMO PREVIEW)
+    Uncomment and verify every field once Deekei Hotel & Spa confirms its exact
+    address, phone, email, opening hours, services, and website URL. Do not add
+    ratings or review counts unless sourced from verified third-party data.
+
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Hotel",
+      "name": "Deekei Hotel & Spa",
+      "description": "Dining, hospitality, and gathering venue in Mukuyu, Mukuyu Market, Murang'a, Kenya.",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Mukuyu, Mukuyu Market",
+        "addressLocality": "Murang'a",
+        "addressCountry": "KE"
+      },
+      "hasMap": "https://maps.app.goo.gl/AF3twZYP8hhNdL5J9?g_st=ac",
+      "telephone": "+254XXXXXXXXX",
+      "openingHoursSpecification": [
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"],
+          "opens": "07:00",
+          "closes": "21:00"
+        },
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": ["Sunday"],
+          "opens": "10:00",
+          "closes": "21:00"
+        }
+      ]
+    }
+    </script>
+  -->
+
+  <!-- Google Fonts: Playfair Display (headings) & Inter (body) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&display=swap"
+    rel="stylesheet"
+  />
+
+  <style>
+    /* =========================================================================
+       1. DESIGN TOKENS & RESET
+       ========================================================================= */
+    :root {
+      --bg-main: #0C0E17;
+      --bg-card: #171A27;
+      --bg-hover: #1F2333;
+      --primary: #D97706;
+      --primary-hover: #F59E0B;
+      --text-main: #F8FAFC;
+      --text-muted: #94A3B8;
+      --border: rgba(255, 255, 255, 0.08);
+      --border-strong: rgba(255, 255, 255, 0.16);
+      --success: #22C55E;
+      --success-hover: #4ADE80;
+      --error: #F87171;
+      --error-bg: rgba(248, 113, 113, 0.1);
+      --font-heading: 'Playfair Display', Georgia, 'Times New Roman', serif;
+      --font-body: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      --container-width: 1200px;
+      --section-spacing: 64px;
+      --card-radius: 18px;
+      --header-height: 70px;
+      --shadow-soft: 0 18px 42px rgba(0, 0, 0, 0.34);
+      --shadow-card: 0 10px 28px rgba(0, 0, 0, 0.24);
+      --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    @media (min-width: 768px) {
+      :root { --section-spacing: 88px; }
+    }
+
+    @media (min-width: 1024px) {
+      :root { --section-spacing: 100px; }
+    }
+
+    *, *::before, *::after { box-sizing: border-box; }
+
+    html {
+      scroll-behavior: smooth;
+      background-color: var(--bg-main);
+      color: var(--text-main);
+      font-family: var(--font-body);
+      -webkit-text-size-adjust: 100%;
+    }
+
+    body {
+      margin: 0;
+      padding: 0;
+      background-color: var(--bg-main);
+      color: var(--text-main);
+      font-family: var(--font-body);
+      font-size: 16px;
+      line-height: 1.65;
+      letter-spacing: 0.005em;
+      overflow-x: hidden;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+      }
+    }
+
+    img { display: block; max-width: 100%; }
+    a { color: inherit; }
+    button, input, textarea, select { font: inherit; }
+
+    h1, h2, h3, h4 {
+      margin: 0;
+      font-family: var(--font-heading);
+      font-weight: 600;
+      line-height: 1.18;
+      color: var(--text-main);
+      text-wrap: balance;
+    }
+
+    p { margin: 0; }
+
+    .skip-link {
+      position: absolute;
+      top: -120px;
+      left: 16px;
+      z-index: 200;
+      background: var(--primary);
+      color: var(--bg-main);
+      font-weight: 600;
+      padding: 12px 18px;
+      border-radius: 10px;
+      text-decoration: none;
+      transition: top 160ms var(--ease-out);
+    }
+
+    .skip-link:focus {
+      top: 12px;
+      outline: 2px solid var(--text-main);
+      outline-offset: 2px;
+    }
+
+    :focus-visible {
+      outline: 2px solid var(--primary-hover);
+      outline-offset: 3px;
+    }
+
+    .sr-only {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      padding: 0;
+      margin: -1px;
+      overflow: hidden;
+      clip: rect(0, 0, 0, 0);
+      white-space: nowrap;
+      border: 0;
+    }
+
+    .container {
+      width: 100%;
+      max-width: var(--container-width);
+      margin-inline: auto;
+      padding-inline: 18px;
+    }
+
+    @media (min-width: 640px) {
+      .container { padding-inline: 28px; }
+    }
+
+    section[id] { scroll-margin-top: calc(var(--header-height) + 16px); }
+
+    .section { padding-block: var(--section-spacing); position: relative; }
+
+    .section--alt {
+      background:
+        radial-gradient(ellipse 65% 45% at 50% 0%, rgba(217, 119, 6, 0.06), transparent 70%),
+        linear-gradient(180deg, rgba(23, 26, 39, 0.42) 0%, rgba(12, 14, 23, 0) 100%);
+      border-top: 1px solid var(--border);
+    }
+
+    .section-divider { border-top: 1px solid var(--border); }
+
+    .section-kicker {
+      display: block;
+      font-family: var(--font-body);
+      font-size: 0.78rem;
+      font-weight: 600;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--primary-hover);
+      margin-bottom: 12px;
+    }
+
+    .section-heading {
+      font-size: clamp(1.85rem, 3.6vw, 2.75rem);
+      letter-spacing: -0.015em;
+      margin-bottom: 16px;
+    }
+
+    .section-lead {
+      font-size: 1.02rem;
+      color: var(--text-muted);
+      max-width: 62ch;
+      line-height: 1.7;
+    }
+
+    .section-note {
+      margin-top: 10px;
+      font-size: 0.86rem;
+      color: #FCD34D;
+    }
+
+    .section-header { margin-bottom: 40px; }
+
+    /* =========================================================================
+       2. BUTTONS
+       ========================================================================= */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 9px;
+      min-height: 46px;
+      padding: 11px 22px;
+      border-radius: 12px;
+      border: 1px solid transparent;
+      font-family: var(--font-body);
+      font-size: 0.95rem;
+      font-weight: 600;
+      line-height: 1.2;
+      text-decoration: none;
+      white-space: nowrap;
+      cursor: pointer;
+      transition:
+        background-color 180ms var(--ease-out),
+        border-color 180ms var(--ease-out),
+        color 180ms var(--ease-out),
+        transform 180ms var(--ease-out),
+        box-shadow 180ms var(--ease-out);
+    }
+
+    .btn svg { width: 18px; height: 18px; flex-shrink: 0; }
+    .btn:active { transform: translateY(1px); }
+    .btn:disabled { opacity: 0.65; cursor: not-allowed; transform: none; }
+
+    .btn--primary {
+      background-color: var(--primary);
+      color: var(--bg-main);
+      box-shadow: 0 8px 24px rgba(217, 119, 6, 0.25);
+    }
+
+    .btn--primary:hover:not(:disabled) {
+      background-color: var(--primary-hover);
+      box-shadow: 0 10px 28px rgba(245, 158, 11, 0.3);
+      transform: translateY(-1px);
+    }
+
+    .btn--whatsapp {
+      background-color: var(--success);
+      color: var(--bg-main);
+      box-shadow: 0 8px 24px rgba(34, 197, 94, 0.22);
+    }
+
+    .btn--whatsapp:hover:not(:disabled) {
+      background-color: var(--success-hover);
+      transform: translateY(-1px);
+    }
+
+    .btn--outline {
+      background-color: rgba(12, 14, 23, 0.55);
+      color: var(--text-main);
+      border-color: var(--border-strong);
+      backdrop-filter: blur(8px);
+    }
+
+    .btn--outline:hover:not(:disabled) {
+      background-color: rgba(255, 255, 255, 0.08);
+      border-color: rgba(255, 255, 255, 0.28);
+      transform: translateY(-1px);
+    }
+
+    /* =========================================================================
+       3. STICKY NAVIGATION HEADER
+       ========================================================================= */
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      height: var(--header-height);
+      background-color: rgba(12, 14, 23, 0.88);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      border-bottom: 1px solid var(--border);
+      transition: background-color 200ms var(--ease-out), border-color 200ms var(--ease-out);
+    }
+
+    .site-header.is-scrolled {
+      background-color: rgba(12, 14, 23, 0.96);
+      border-bottom-color: rgba(255, 255, 255, 0.12);
+    }
+
+    .nav-bar {
+      height: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+
+    .brand {
+      font-family: var(--font-heading);
+      font-size: clamp(1.06rem, 3.6vw, 1.32rem);
+      font-weight: 700;
+      color: var(--text-main);
+      text-decoration: none;
+      letter-spacing: -0.01em;
+      white-space: nowrap;
+      flex-shrink: 0;
+      padding-block: 6px;
+      min-height: 44px;
+      display: inline-flex;
+      align-items: center;
+    }
+
+    .nav-links {
+      display: none;
+      align-items: center;
+      gap: 26px;
+      list-style: none;
+      margin: 0;
+      padding: 0;
+    }
+
+    .nav-link {
+      position: relative;
+      font-size: 0.92rem;
+      font-weight: 500;
+      color: var(--text-muted);
+      text-decoration: none;
+      white-space: nowrap;
+      padding-block: 8px;
+      transition: color 180ms var(--ease-out);
+    }
+
+    .nav-link::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      right: 0;
+      bottom: 2px;
+      height: 1.5px;
+      background-color: var(--primary-hover);
+      transform: scaleX(0);
+      transform-origin: left;
+      transition: transform 200ms var(--ease-out);
+    }
+
+    .nav-link:hover,
+    .nav-link:focus-visible,
+    .nav-link.is-active {
+      color: var(--text-main);
+    }
+
+    .nav-link:hover::after,
+    .nav-link:focus-visible::after,
+    .nav-link.is-active::after {
+      transform: scaleX(1);
+    }
+
+    .nav-actions { display: flex; align-items: center; gap: 10px; flex-shrink: 0; }
+    .nav-order-btn { display: none; min-height: 44px; padding: 9px 18px; font-size: 0.88rem; }
+
+    .hamburger-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 44px;
+      height: 44px;
+      border-radius: 10px;
+      border: 1px solid var(--border-strong);
+      background-color: rgba(255, 255, 255, 0.03);
+      color: var(--text-main);
+      cursor: pointer;
+      flex-shrink: 0;
+      transition: background-color 180ms var(--ease-out);
+    }
+
+    .hamburger-btn:hover { background-color: var(--bg-hover); }
+
+    .hamburger-box { position: relative; width: 20px; height: 14px; display: block; }
+
+    .hamburger-line {
+      position: absolute;
+      left: 0;
+      width: 100%;
+      height: 2px;
+      border-radius: 2px;
+      background-color: var(--text-main);
+      transition: transform 220ms var(--ease-out), opacity 180ms var(--ease-out), top 220ms var(--ease-out);
+    }
+
+    .hamburger-line:nth-child(1) { top: 0; }
+    .hamburger-line:nth-child(2) { top: 6px; }
+    .hamburger-line:nth-child(3) { top: 12px; }
+
+    .hamburger-btn[aria-expanded="true"] .hamburger-line:nth-child(1) { top: 6px; transform: rotate(45deg); }
+    .hamburger-btn[aria-expanded="true"] .hamburger-line:nth-child(2) { opacity: 0; transform: translateX(-6px); }
+    .hamburger-btn[aria-expanded="true"] .hamburger-line:nth-child(3) { top: 6px; transform: rotate(-45deg); }
+
+    .mobile-backdrop {
+      position: fixed;
+      inset: 0;
+      top: var(--header-height);
+      z-index: 90;
+      background: rgba(5, 7, 13, 0.68);
+      backdrop-filter: blur(4px);
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 220ms var(--ease-out);
+    }
+
+    .mobile-backdrop.is-open { opacity: 1; pointer-events: auto; }
+
+    .mobile-menu {
+      position: fixed;
+      top: var(--header-height);
+      left: 0;
+      right: 0;
+      z-index: 95;
+      background-color: #111420;
+      border-bottom: 1px solid var(--border-strong);
+      box-shadow: var(--shadow-soft);
+      padding: 16px 18px 24px;
+      transform: translateY(-12px);
+      opacity: 0;
+      visibility: hidden;
+      pointer-events: none;
+      transition: transform 220ms var(--ease-out), opacity 200ms var(--ease-out), visibility 220ms;
+    }
+
+    .mobile-menu.is-open {
+      transform: translateY(0);
+      opacity: 1;
+      visibility: visible;
+      pointer-events: auto;
+    }
+
+    .mobile-nav-list { list-style: none; margin: 0 0 18px; padding: 0; display: flex; flex-direction: column; gap: 4px; }
+
+    .mobile-nav-link {
+      display: flex;
+      align-items: center;
+      min-height: 46px;
+      padding: 10px 12px;
+      border-radius: 10px;
+      text-decoration: none;
+      font-size: 1rem;
+      font-weight: 500;
+      color: var(--text-main);
+    }
+
+    .mobile-nav-link:hover { background-color: var(--bg-hover); color: var(--primary-hover); }
+    .mobile-menu .btn { width: 100%; }
+
+    @media (min-width: 900px) {
+      .nav-links { display: flex; }
+      .nav-order-btn { display: inline-flex; }
+      .hamburger-btn, .mobile-menu, .mobile-backdrop { display: none; }
+    }
+
+    /* =========================================================================
+       4. IMAGE FALLBACK SYSTEM
+       ========================================================================= */
+    .img-frame {
+      position: relative;
+      overflow: hidden;
+      background:
+        radial-gradient(circle at 30% 25%, rgba(217, 119, 6, 0.22), transparent 58%),
+        linear-gradient(145deg, #1b1f30 0%, #0f121d 100%);
+    }
+
+    .img-frame img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 420ms var(--ease-out), opacity 300ms var(--ease-out);
+    }
+
+    .img-fallback {
+      position: absolute;
+      inset: 0;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      padding: 20px;
+      text-align: center;
+      color: var(--text-muted);
+      background:
+        radial-gradient(circle at 70% 20%, rgba(217, 119, 6, 0.2), transparent 55%),
+        linear-gradient(145deg, #1c2032 0%, #0e111b 100%);
+    }
+
+    .img-fallback svg { width: 34px; height: 34px; color: var(--primary); opacity: 0.85; }
+    .img-fallback span { font-size: 0.88rem; font-weight: 500; color: var(--text-main); max-width: 24ch; }
+    .img-frame.has-error img { opacity: 0; visibility: hidden; }
+    .img-frame:not(.has-error) .img-fallback { display: none; }
+
+    /* =========================================================================
+       5. HERO SECTION
+       ========================================================================= */
+    .hero {
+      position: relative;
+      min-height: min(86svh, 760px);
+      display: flex;
+      align-items: center;
+      overflow: hidden;
+      background-color: #090b12;
+      isolation: isolate;
+    }
+
+    .hero-media { position: absolute; inset: 0; z-index: -2; }
+    .hero-media img { width: 100%; height: 100%; object-fit: cover; object-position: center; transform: scale(1.02); }
+
+    .hero-overlay {
+      position: absolute;
+      inset: 0;
+      z-index: -1;
+      background:
+        linear-gradient(95deg, rgba(12, 14, 23, 0.94) 0%, rgba(12, 14, 23, 0.82) 48%, rgba(12, 14, 23, 0.56) 100%),
+        linear-gradient(180deg, rgba(12, 14, 23, 0.35) 0%, rgba(12, 14, 23, 0.12) 50%, rgba(12, 14, 23, 0.96) 100%);
+    }
+
+    .hero-inner { width: 100%; padding-block: 72px 56px; }
+    @media (min-width: 768px) { .hero-inner { padding-block: 96px 76px; } }
+    .hero-content { max-width: 700px; }
+
+    .hero-label {
+      display: block;
+      font-size: 0.78rem;
+      font-weight: 600;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: var(--primary-hover);
+      margin-bottom: 18px;
+    }
+
+    .hero-title {
+      font-size: clamp(2.35rem, 5.6vw, 4rem);
+      font-weight: 700;
+      line-height: 1.08;
+      letter-spacing: -0.02em;
+      color: var(--text-main);
+      margin-bottom: 20px;
+    }
+
+    .hero-text {
+      font-size: clamp(1rem, 1.55vw, 1.14rem);
+      color: #CBD5E1;
+      line-height: 1.7;
+      max-width: 56ch;
+      margin-bottom: 32px;
+    }
+
+    .hero-actions { display: flex; flex-wrap: wrap; gap: 14px; margin-bottom: 44px; }
+    @media (max-width: 479px) { .hero-actions .btn { width: 100%; } }
+
+    .hero-highlights {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 16px;
+      padding-top: 26px;
+      border-top: 1px solid rgba(255, 255, 255, 0.14);
+      max-width: 700px;
+    }
+
+    @media (min-width: 640px) {
+      .hero-highlights { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; }
+    }
+
+    .hero-highlight {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      color: #E2E8F0;
+      font-size: 0.92rem;
+      font-weight: 500;
+    }
+
+    .hero-highlight svg { width: 18px; height: 18px; color: var(--primary-hover); flex-shrink: 0; }
+
+    /* =========================================================================
+       6. MENU SECTION + SEARCH & ORDER BAG CONTROLS
+       ========================================================================= */
+    .menu-toolbar {
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+      margin-bottom: 32px;
+    }
+
+    @media (min-width: 900px) {
+      .menu-toolbar { flex-direction: row; align-items: center; justify-content: space-between; gap: 20px; }
+    }
+
+    .filter-bar { display: flex; flex-wrap: wrap; gap: 10px; }
+
+    .filter-btn {
+      min-height: 44px;
+      padding: 9px 18px;
+      border-radius: 999px;
+      border: 1px solid var(--border-strong);
+      background-color: var(--bg-card);
+      color: var(--text-muted);
+      font-size: 0.9rem;
+      font-weight: 500;
+      cursor: pointer;
+      white-space: nowrap;
+      transition: background-color 180ms var(--ease-out), border-color 180ms var(--ease-out), color 180ms var(--ease-out);
+    }
+
+    .filter-btn:hover { background-color: var(--bg-hover); color: var(--text-main); }
+
+    .filter-btn[aria-pressed="true"] {
+      background-color: var(--primary);
+      border-color: var(--primary);
+      color: var(--bg-main);
+      font-weight: 600;
+    }
+
+    .filter-count { opacity: 0.72; font-size: 0.8em; font-variant-numeric: tabular-nums; margin-left: 5px; }
+
+    .menu-search-wrap { position: relative; width: 100%; }
+    @media (min-width: 900px) { .menu-search-wrap { max-width: 280px; flex-shrink: 0; } }
+
+    .menu-search-icon {
+      position: absolute;
+      left: 14px;
+      top: 50%;
+      transform: translateY(-50%);
+      width: 17px;
+      height: 17px;
+      color: var(--text-muted);
+      pointer-events: none;
+    }
+
+    .menu-search {
+      width: 100%;
+      min-height: 44px;
+      padding: 10px 14px 10px 40px;
+      border-radius: 999px;
+      border: 1px solid var(--border-strong);
+      background-color: var(--bg-card);
+      color: var(--text-main);
+      font-size: 16px;
+    }
+
+    .menu-search::placeholder { color: var(--text-muted); font-size: 0.9rem; }
+    .menu-search:focus { outline: none; border-color: var(--primary-hover); box-shadow: 0 0 0 3px rgba(245, 158, 11, 0.18); }
+
+    .menu-grid { display: grid; grid-template-columns: 1fr; gap: 22px; }
+    @media (min-width: 600px) { .menu-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+    @media (min-width: 1024px) { .menu-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
+
+    .menu-card {
+      background-color: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: var(--card-radius);
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      box-shadow: var(--shadow-card);
+      transition: transform 220ms var(--ease-out), border-color 220ms var(--ease-out), background-color 220ms var(--ease-out);
+      animation: cardFadeIn 260ms var(--ease-out) both;
+    }
+
+    .menu-card:hover { transform: translateY(-4px); background-color: var(--bg-hover); border-color: rgba(245, 158, 11, 0.34); }
+    .menu-card:hover .menu-card-img img { transform: scale(1.05); }
+
+    @keyframes cardFadeIn {
+      from { opacity: 0; transform: translateY(10px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    .menu-card-img { aspect-ratio: 4 / 3; width: 100%; }
+    .menu-card-body { padding: 18px; display: flex; flex-direction: column; flex: 1; }
+
+    .menu-card-meta {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      margin-bottom: 10px;
+      font-size: 0.78rem;
+      line-height: 1.2;
+    }
+
+    .menu-category { color: var(--text-muted); font-weight: 500; }
+
+    .menu-badge {
+      color: var(--primary-hover);
+      font-weight: 600;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      font-size: 0.7rem;
+      white-space: nowrap;
+    }
+
+    .menu-card-title { font-family: var(--font-heading); font-size: 1.16rem; font-weight: 600; line-height: 1.3; margin-bottom: 8px; }
+    .menu-card-desc { font-size: 0.9rem; line-height: 1.6; color: var(--text-muted); margin-bottom: 18px; flex: 1; }
+
+    .menu-card-footer {
+      margin-top: auto;
+      padding-top: 14px;
+      border-top: 1px solid var(--border);
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .menu-price { font-size: 1.12rem; font-weight: 700; color: var(--text-main); font-variant-numeric: tabular-nums; }
+    .menu-card-actions { display: flex; flex-direction: column; gap: 8px; }
+
+    .btn--add-order {
+      width: 100%;
+      min-height: 44px;
+      padding: 10px 16px;
+      font-size: 0.9rem;
+      background-color: var(--primary);
+      color: var(--bg-main);
+    }
+
+    .btn--add-order:hover:not(:disabled) { background-color: var(--primary-hover); transform: translateY(-1px); }
+
+    .qty-inline {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      border: 1px solid rgba(245, 158, 11, 0.45);
+      background-color: rgba(217, 119, 6, 0.12);
+      border-radius: 12px;
+      min-height: 44px;
+      padding: 2px;
+    }
+
+    .qty-btn {
+      width: 40px;
+      height: 40px;
+      border-radius: 9px;
+      border: none;
+      background: transparent;
+      color: var(--text-main);
+      font-size: 1.15rem;
+      font-weight: 600;
+      cursor: pointer;
+    }
+
+    .qty-btn:hover { background-color: rgba(245, 158, 11, 0.22); }
+    .qty-value { font-size: 0.92rem; font-weight: 600; color: #FCD34D; font-variant-numeric: tabular-nums; white-space: nowrap; }
+
+    .menu-direct-link {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      min-height: 36px;
+      padding: 4px 8px;
+      font-size: 0.82rem;
+      font-weight: 500;
+      color: var(--text-muted);
+      text-decoration: none;
+    }
+
+    .menu-direct-link:hover { color: var(--success-hover); text-decoration: underline; text-underline-offset: 3px; }
+    .menu-direct-link svg { width: 14px; height: 14px; }
+
+    .menu-empty {
+      grid-column: 1 / -1;
+      text-align: center;
+      padding: 48px 24px;
+      background-color: var(--bg-card);
+      border: 1px dashed var(--border-strong);
+      border-radius: var(--card-radius);
+      color: var(--text-muted);
+    }
+
+    .menu-empty h3 { font-size: 1.35rem; margin-bottom: 8px; }
+    .menu-empty .btn { margin-top: 16px; }
+
+    /* =========================================================================
+       7. HOSPITALITY, EVENTS & SPA SECTION
+       ========================================================================= */
+    .story-grid { display: grid; grid-template-columns: 1fr; gap: 36px; align-items: center; margin-bottom: 48px; }
+    @media (min-width: 900px) { .story-grid { grid-template-columns: 1fr 1.08fr; gap: 56px; } }
+
+    .story-media {
+      aspect-ratio: 4 / 3;
+      border-radius: var(--card-radius);
+      border: 1px solid var(--border);
+      box-shadow: var(--shadow-soft);
+    }
+
+    .story-prose { display: flex; flex-direction: column; gap: 16px; color: #CBD5E1; font-size: 1rem; line-height: 1.75; margin: 22px 0 28px; }
+
+    .exp-grid { display: grid; grid-template-columns: 1fr; gap: 22px; }
+    @media (min-width: 768px) { .exp-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+
+    .exp-card {
+      background-color: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: var(--card-radius);
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      box-shadow: var(--shadow-card);
+    }
+
+    .exp-card-img { aspect-ratio: 4 / 3; width: 100%; }
+    .exp-card-body { padding: 22px; display: flex; flex-direction: column; flex: 1; gap: 10px; }
+    .exp-card-title { font-size: 1.24rem; }
+    .exp-card-desc { font-size: 0.92rem; color: var(--text-muted); line-height: 1.6; flex: 1; }
+    .exp-note { font-size: 0.78rem; color: #FCD34D; font-weight: 500; }
+
+    .exp-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      margin-top: 6px;
+      color: var(--primary-hover);
+      font-size: 0.9rem;
+      font-weight: 600;
+      text-decoration: none;
+      min-height: 36px;
+    }
+
+    .exp-link:hover { text-decoration: underline; text-underline-offset: 3px; }
+
+    /* =========================================================================
+       8. REVIEWS SECTION (SAMPLE TESTIMONIALS)
+       ========================================================================= */
+    .reviews-note { margin-top: 12px; font-size: 0.9rem; color: var(--text-muted); }
+    .reviews-grid { display: grid; grid-template-columns: 1fr; gap: 22px; }
+    @media (min-width: 768px) { .reviews-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+
+    .review-card {
+      background-color: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: var(--card-radius);
+      padding: 26px;
+      display: flex;
+      flex-direction: column;
+      box-shadow: var(--shadow-card);
+    }
+
+    .review-top { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 18px; flex-wrap: wrap; }
+    .review-stars { display: inline-flex; gap: 3px; color: var(--primary-hover); }
+    .review-stars svg { width: 17px; height: 17px; fill: currentColor; }
+
+    /* Remove ONLY when replaced with a genuine, verified customer review */
+    .sample-tag {
+      font-size: 0.72rem;
+      font-weight: 600;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      color: #FCD34D;
+      border: 1px solid rgba(245, 158, 11, 0.35);
+      background-color: rgba(217, 119, 6, 0.1);
+      padding: 4px 10px;
+      border-radius: 6px;
+      white-space: nowrap;
+    }
+
+    .review-quote { font-size: 0.98rem; line-height: 1.72; color: #E2E8F0; margin: 0 0 22px; flex: 1; }
+    .review-author { padding-top: 14px; border-top: 1px solid var(--border); }
+    .review-name { font-family: var(--font-heading); font-size: 1.08rem; font-weight: 600; color: var(--text-main); }
+    .review-location { font-size: 0.85rem; color: var(--text-muted); margin-top: 2px; }
+
+    /* =========================================================================
+       9. TABLE / EVENT / SPA ENQUIRY FORM
+       ========================================================================= */
+    .reserve-layout { display: grid; grid-template-columns: 1fr; gap: 36px; align-items: start; }
+    @media (min-width: 960px) { .reserve-layout { grid-template-columns: 0.88fr 1.12fr; gap: 52px; } }
+
+    .reserve-info-list { margin: 28px 0 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 16px; }
+    .reserve-info-item { display: flex; align-items: flex-start; gap: 12px; color: #CBD5E1; font-size: 0.95rem; line-height: 1.55; }
+    .reserve-info-item svg { width: 20px; height: 20px; color: var(--primary-hover); flex-shrink: 0; margin-top: 2px; }
+    .reserve-info-item a { color: var(--primary-hover); text-underline-offset: 3px; }
+
+    .reserve-card {
+      background-color: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: var(--card-radius);
+      padding: 26px 20px;
+      box-shadow: var(--shadow-soft);
+    }
+
+    @media (min-width: 640px) { .reserve-card { padding: 34px; } }
+
+    .form-grid { display: grid; grid-template-columns: 1fr; gap: 18px; }
+    @media (min-width: 600px) {
+      .form-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .form-field--full { grid-column: 1 / -1; }
+    }
+
+    .form-field { display: flex; flex-direction: column; gap: 7px; }
+    .form-label { font-size: 0.9rem; font-weight: 500; color: var(--text-main); }
+    .form-label span { color: var(--primary-hover); }
+
+    .form-input, .form-textarea, .form-select {
+      width: 100%;
+      min-height: 46px;
+      padding: 11px 14px;
+      border-radius: 12px;
+      border: 1px solid var(--border-strong);
+      background-color: var(--bg-main);
+      color: var(--text-main);
+      font-size: 16px;
+      line-height: 1.4;
+      color-scheme: dark;
+      transition: border-color 180ms var(--ease-out), box-shadow 180ms var(--ease-out);
+    }
+
+    .form-textarea { min-height: 100px; resize: vertical; }
+    .form-input::placeholder, .form-textarea::placeholder { color: #64748B; }
+    .form-input:focus, .form-textarea:focus, .form-select:focus {
+      outline: none;
+      border-color: var(--primary-hover);
+      box-shadow: 0 0 0 3px rgba(245, 158, 11, 0.2);
+    }
+
+    .form-input[aria-invalid="true"], .form-textarea[aria-invalid="true"] {
+      border-color: var(--error);
+      background-color: var(--error-bg);
+    }
+
+    .form-hint { font-size: 0.82rem; color: var(--text-muted); line-height: 1.45; }
+    .form-hint a { color: var(--primary-hover); text-underline-offset: 2px; }
+    .field-error { font-size: 0.82rem; color: var(--error); font-weight: 500; }
+    .field-error:empty { display: none; }
+
+    .quick-picks { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 2px; }
+
+    .quick-chip {
+      border: 1px solid var(--border-strong);
+      background-color: rgba(255, 255, 255, 0.03);
+      color: var(--text-muted);
+      font-size: 0.78rem;
+      font-weight: 500;
+      padding: 5px 11px;
+      min-height: 32px;
+      border-radius: 8px;
+      cursor: pointer;
+      white-space: nowrap;
+    }
+
+    .quick-chip:hover:not(:disabled) { color: var(--text-main); border-color: rgba(245, 158, 11, 0.45); }
+    .quick-chip.is-active { background-color: rgba(217, 119, 6, 0.18); border-color: var(--primary-hover); color: #FCD34D; }
+    .quick-chip:disabled { opacity: 0.4; cursor: not-allowed; text-decoration: line-through; }
+
+    .reserve-submit-row { margin-top: 22px; display: flex; flex-direction: column; gap: 12px; }
+    .reserve-submit-row .btn { width: 100%; }
+    .reserve-disclaimer { font-size: 0.84rem; color: var(--text-muted); line-height: 1.55; text-align: center; }
+
+    .reserve-result {
+      margin-top: 20px;
+      padding: 18px;
+      border-radius: 14px;
+      border: 1px solid rgba(34, 197, 94, 0.35);
+      background-color: rgba(34, 197, 94, 0.08);
+      color: var(--text-main);
+      font-size: 0.92rem;
+      line-height: 1.6;
+    }
+
+    .reserve-result[hidden] { display: none; }
+    .reserve-result strong { display: block; color: #86EFAC; margin-bottom: 6px; font-size: 0.98rem; }
+    .reserve-fallback-link { display: inline-flex; align-items: center; gap: 8px; margin-top: 12px; color: #86EFAC; font-weight: 600; text-decoration: underline; text-underline-offset: 3px; min-height: 44px; }
+
+    /* =========================================================================
+       10. CONTACT SECTION
+       ========================================================================= */
+    .contact-grid { display: grid; grid-template-columns: 1fr; gap: 28px; align-items: stretch; }
+    @media (min-width: 900px) { .contact-grid { grid-template-columns: 1fr 1.05fr; gap: 36px; } }
+
+    .contact-card {
+      background-color: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: var(--card-radius);
+      padding: 28px 22px;
+      display: flex;
+      flex-direction: column;
+      box-shadow: var(--shadow-card);
+    }
+
+    @media (min-width: 640px) { .contact-card { padding: 36px; } }
+    .contact-brand { font-family: var(--font-heading); font-size: 1.6rem; margin-bottom: 22px; }
+    .contact-list { list-style: none; margin: 0 0 28px; padding: 0; display: flex; flex-direction: column; gap: 18px; }
+    .contact-item { display: flex; align-items: flex-start; gap: 14px; }
+
+    .contact-icon {
+      width: 40px;
+      height: 40px;
+      border-radius: 10px;
+      background-color: rgba(217, 119, 6, 0.12);
+      border: 1px solid rgba(217, 119, 6, 0.25);
+      color: var(--primary-hover);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .contact-icon svg { width: 19px; height: 19px; }
+    .contact-label { display: block; font-size: 0.78rem; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: var(--text-muted); margin-bottom: 2px; }
+    .contact-value { font-size: 0.96rem; color: var(--text-main); text-decoration: none; word-break: break-word; }
+    a.contact-value:hover { color: var(--primary-hover); text-decoration: underline; text-underline-offset: 3px; }
+    .hours-status { display: block; margin-top: 4px; font-size: 0.84rem; font-weight: 500; color: var(--text-muted); }
+    .hours-status.is-open { color: #86EFAC; }
+
+    .contact-value-row { display: flex; align-items: center; flex-wrap: wrap; gap: 10px; }
+
+    .copy-btn {
+      border: 1px solid var(--border-strong);
+      background-color: rgba(255, 255, 255, 0.04);
+      color: var(--text-muted);
+      font-size: 0.76rem;
+      font-weight: 500;
+      padding: 4px 10px;
+      min-height: 30px;
+      border-radius: 6px;
+      cursor: pointer;
+    }
+
+    .copy-btn:hover { color: var(--text-main); border-color: rgba(255, 255, 255, 0.28); }
+    .copy-btn.is-copied { color: #86EFAC; border-color: rgba(34, 197, 94, 0.45); background-color: rgba(34, 197, 94, 0.12); }
+
+    .contact-cta { margin-top: auto; }
+    .contact-note { margin-top: 12px; font-size: 0.8rem; color: var(--text-muted); line-height: 1.45; }
+
+    .map-placeholder {
+      position: relative;
+      background:
+        linear-gradient(180deg, rgba(23, 26, 39, 0.85) 0%, rgba(12, 14, 23, 0.95) 100%),
+        repeating-linear-gradient(0deg, transparent, transparent 39px, rgba(255, 255, 255, 0.04) 39px, rgba(255, 255, 255, 0.04) 40px),
+        repeating-linear-gradient(90deg, transparent, transparent 39px, rgba(255, 255, 255, 0.04) 39px, rgba(255, 255, 255, 0.04) 40px);
+      border: 1px solid var(--border-strong);
+      border-radius: var(--card-radius);
+      padding: 40px 26px;
+      min-height: 340px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      gap: 16px;
+      box-shadow: var(--shadow-card);
+      overflow: hidden;
+    }
+
+    .map-placeholder-grid {
+      position: absolute;
+      inset: 0;
+      opacity: 0.28;
+      background-image:
+        linear-gradient(to right, rgba(217, 119, 6, 0.2) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(217, 119, 6, 0.2) 1px, transparent 1px);
+      background-size: 44px 44px;
+      pointer-events: none;
+    }
+
+    .map-placeholder-content { position: relative; z-index: 1; max-width: 38ch; display: flex; flex-direction: column; align-items: center; gap: 14px; }
+
+    .map-icon-wrap {
+      width: 56px;
+      height: 56px;
+      border-radius: 50%;
+      background-color: rgba(217, 119, 6, 0.14);
+      border: 1px solid rgba(217, 119, 6, 0.35);
+      color: var(--primary-hover);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .map-icon-wrap svg { width: 26px; height: 26px; }
+    .map-placeholder h3 { font-size: 1.32rem; }
+    .map-placeholder p { font-size: 0.92rem; color: var(--text-muted); line-height: 1.6; }
+
+    /* =========================================================================
+       11. FOOTER & ORDER BAG DRAWER
+       ========================================================================= */
+    .site-footer { background-color: #080A11; border-top: 1px solid var(--border); padding-top: 64px; padding-bottom: 32px; }
+    .footer-grid { display: grid; grid-template-columns: 1fr; gap: 36px; padding-bottom: 44px; border-bottom: 1px solid var(--border); }
+    @media (min-width: 640px) { .footer-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+    @media (min-width: 960px) { .footer-grid { grid-template-columns: 1.4fr 0.85fr 1fr 1.1fr; } }
+
+    .footer-brand { font-family: var(--font-heading); font-size: 1.45rem; font-weight: 700; margin-bottom: 10px; }
+    .footer-tagline { color: var(--text-muted); font-size: 0.94rem; line-height: 1.65; max-width: 34ch; margin-bottom: 20px; }
+    .footer-heading { font-family: var(--font-body); font-size: 0.8rem; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; color: var(--primary-hover); margin-bottom: 14px; }
+    .footer-links { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 8px; }
+    .footer-links a, .footer-text { color: var(--text-muted); font-size: 0.92rem; text-decoration: none; line-height: 1.55; display: inline-block; padding-block: 3px; }
+    .footer-links a:hover { color: var(--text-main); }
+    .footer-bottom { padding-top: 24px; display: flex; flex-direction: column; gap: 10px; font-size: 0.86rem; color: var(--text-muted); }
+    @media (min-width: 768px) { .footer-bottom { flex-direction: row; justify-content: space-between; align-items: center; } }
+    .footer-credit a { color: var(--primary-hover); text-decoration: none; font-weight: 500; }
+    .footer-credit a:hover { text-decoration: underline; text-underline-offset: 3px; }
+    .footer-note { margin-top: 12px; font-size: 0.8rem; color: #64748B; }
+
+    .noscript-banner { background-color: #1f2333; color: var(--text-main); border-bottom: 1px solid var(--primary); padding: 12px 18px; font-size: 0.9rem; text-align: center; }
+
+    /* Floating compact order bag bar */
+    .floating-bag-bar {
+      position: fixed;
+      left: 50%;
+      bottom: max(14px, env(safe-area-inset-bottom));
+      transform: translateX(-50%) translateY(18px);
+      z-index: 80;
+      width: calc(100% - 28px);
+      max-width: 440px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 9px 10px 9px 18px;
+      border-radius: 16px;
+      background-color: rgba(23, 26, 39, 0.96);
+      border: 1px solid rgba(245, 158, 11, 0.42);
+      box-shadow: 0 18px 40px rgba(0, 0, 0, 0.55);
+      backdrop-filter: blur(12px);
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 220ms var(--ease-out), transform 220ms var(--ease-out);
+    }
+
+    .floating-bag-bar.is-visible { opacity: 1; transform: translateX(-50%) translateY(0); pointer-events: auto; }
+    .floating-bag-meta { display: flex; flex-direction: column; line-height: 1.25; min-width: 0; }
+    .floating-bag-count { font-size: 0.78rem; color: var(--text-muted); font-weight: 500; }
+    .floating-bag-total { font-size: 0.98rem; font-weight: 700; color: var(--text-main); font-variant-numeric: tabular-nums; }
+    .floating-bag-bar .btn { min-height: 42px; padding: 9px 16px; font-size: 0.88rem; flex-shrink: 0; }
+
+    /* Slide-out order bag drawer */
+    .bag-backdrop { position: fixed; inset: 0; z-index: 140; background: rgba(5, 7, 13, 0.72); backdrop-filter: blur(4px); opacity: 0; pointer-events: none; transition: opacity 220ms var(--ease-out); }
+    .bag-backdrop.is-open { opacity: 1; pointer-events: auto; }
+
+    .bag-drawer {
+      position: fixed;
+      top: 0;
+      right: 0;
+      bottom: 0;
+      z-index: 150;
+      width: min(100vw, 430px);
+      background-color: #111420;
+      border-left: 1px solid var(--border-strong);
+      box-shadow: -16px 0 48px rgba(0, 0, 0, 0.55);
+      display: flex;
+      flex-direction: column;
+      transform: translateX(100%);
+      transition: transform 260ms var(--ease-out);
+    }
+
+    .bag-drawer.is-open { transform: translateX(0); }
+    .bag-header { padding: 20px 22px; border-bottom: 1px solid var(--border); display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+    .bag-title { font-family: var(--font-heading); font-size: 1.4rem; }
+    .bag-close-btn { width: 40px; height: 40px; border-radius: 10px; border: 1px solid var(--border-strong); background: transparent; color: var(--text-main); font-size: 1.35rem; cursor: pointer; display: inline-flex; align-items: center; justify-content: center; }
+    .bag-close-btn:hover { background-color: var(--bg-hover); }
+    .bag-body { flex: 1; overflow-y: auto; padding: 20px 22px; display: flex; flex-direction: column; gap: 18px; }
+    .bag-empty { padding: 36px 12px; text-align: center; color: var(--text-muted); }
+    .bag-list { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 12px; }
+    .bag-item { background-color: var(--bg-card); border: 1px solid var(--border); border-radius: 14px; padding: 14px; display: flex; flex-direction: column; gap: 10px; }
+    .bag-item-top { display: flex; justify-content: space-between; align-items: flex-start; gap: 12px; }
+    .bag-item-name { font-weight: 600; font-size: 0.94rem; line-height: 1.35; }
+    .bag-item-price { font-size: 0.86rem; color: var(--text-muted); font-variant-numeric: tabular-nums; white-space: nowrap; }
+    .bag-item-controls { display: flex; align-items: center; justify-content: space-between; gap: 10px; }
+    .bag-stepper { display: inline-flex; align-items: center; border: 1px solid var(--border-strong); border-radius: 9px; overflow: hidden; background-color: var(--bg-main); }
+    .bag-stepper button { width: 34px; height: 34px; border: none; background: transparent; color: var(--text-main); font-size: 1rem; font-weight: 600; cursor: pointer; }
+    .bag-stepper button:hover { background-color: var(--bg-hover); }
+    .bag-stepper span { min-width: 28px; text-align: center; font-size: 0.88rem; font-weight: 600; font-variant-numeric: tabular-nums; }
+    .bag-remove-btn { border: none; background: transparent; color: var(--text-muted); font-size: 0.8rem; cursor: pointer; padding: 6px 8px; }
+    .bag-remove-btn:hover { color: var(--error); }
+    .bag-fulfillment { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; padding: 4px; border-radius: 12px; background-color: var(--bg-card); border: 1px solid var(--border); }
+    .bag-mode-btn { min-height: 38px; border-radius: 9px; border: none; background: transparent; color: var(--text-muted); font-size: 0.88rem; font-weight: 500; cursor: pointer; }
+    .bag-mode-btn[aria-pressed="true"] { background-color: var(--primary); color: var(--bg-main); font-weight: 600; }
+    .bag-footer { padding: 18px 22px 24px; border-top: 1px solid var(--border); background-color: #0e111b; display: flex; flex-direction: column; gap: 12px; }
+    .bag-summary-row { display: flex; align-items: center; justify-content: space-between; font-size: 1rem; font-weight: 700; font-variant-numeric: tabular-nums; }
+    .bag-disclaimer { font-size: 0.78rem; color: var(--text-muted); line-height: 1.45; }
+    .bag-clear-btn { border: none; background: transparent; color: var(--text-muted); font-size: 0.82rem; cursor: pointer; text-decoration: underline; text-underline-offset: 3px; align-self: center; padding: 4px 8px; }
+    .bag-fallback-link { font-size: 0.84rem; color: #86EFAC; text-align: center; text-decoration: underline; text-underline-offset: 3px; }
+
+    .toast {
+      position: fixed;
+      left: 50%;
+      bottom: 84px;
+      transform: translateX(-50%) translateY(12px);
+      z-index: 130;
+      max-width: calc(100% - 32px);
+      background-color: #1c2032;
+      color: var(--text-main);
+      border: 1px solid var(--border-strong);
+      border-radius: 12px;
+      padding: 10px 14px;
+      font-size: 0.88rem;
+      box-shadow: 0 12px 28px rgba(0, 0, 0, 0.45);
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 200ms var(--ease-out), transform 200ms var(--ease-out);
+    }
+
+    .toast.is-visible { opacity: 1; transform: translateX(-50%) translateY(0); pointer-events: auto; }
+    .toast button { border: none; background: transparent; color: var(--primary-hover); font-weight: 600; font-size: 0.86rem; cursor: pointer; white-space: nowrap; }
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <noscript>
+    <div class="noscript-banner">
+      JavaScript is turned off. You can still view our location on
+      <a href="https://maps.app.goo.gl/AF3twZYP8hhNdL5J9?g_st=ac" target="_blank" rel="noopener noreferrer" style="color:#F59E0B;">Google Maps</a>.
+    </div>
+  </noscript>
+
+  <!-- STICKY NAVIGATION -->
+  <header class="site-header" id="site-header">
+    <div class="container nav-bar">
+      <a href="#top" class="brand" id="nav-brand">Deekei Hotel &amp; Spa</a>
+
+      <nav aria-label="Primary navigation">
+        <ul class="nav-links">
+          <li><a class="nav-link" href="#menu">Menu</a></li>
+          <li><a class="nav-link" href="#experiences">Experiences</a></li>
+          <li><a class="nav-link" href="#reviews">Reviews</a></li>
+          <li><a class="nav-link" href="#reserve">Reserve</a></li>
+          <li><a class="nav-link" href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <a id="nav-order-btn" class="btn btn--primary nav-order-btn" href="https://wa.me/254758032444" target="_blank" rel="noopener noreferrer">
+          Order Now
+        </a>
+        <button type="button" class="hamburger-btn" id="hamburger-btn" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="mobile-menu">
+          <span class="hamburger-box" aria-hidden="true">
+            <span class="hamburger-line"></span>
+            <span class="hamburger-line"></span>
+            <span class="hamburger-line"></span>
+          </span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div class="mobile-backdrop" id="mobile-backdrop" hidden></div>
+  <div class="mobile-menu" id="mobile-menu" role="dialog" aria-label="Mobile navigation" hidden>
+    <nav aria-label="Mobile navigation links">
+      <ul class="mobile-nav-list">
+        <li><a class="mobile-nav-link" href="#menu">Menu</a></li>
+        <li><a class="mobile-nav-link" href="#experiences">Experiences</a></li>
+        <li><a class="mobile-nav-link" href="#reviews">Reviews</a></li>
+        <li><a class="mobile-nav-link" href="#reserve">Reserve</a></li>
+        <li><a class="mobile-nav-link" href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+    <a id="mobile-order-btn" class="btn btn--primary" href="https://wa.me/254758032444" target="_blank" rel="noopener noreferrer">Order Now</a>
+  </div>
+
+  <main id="main-content">
+    <!-- HERO -->
+    <section class="hero" id="top" aria-label="Welcome to Deekei Hotel and Spa">
+      <div class="hero-media img-frame" id="hero-img-frame">
+        <img
+          id="hero-image"
+          src="https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&w=1600&q=80"
+          alt="Warm inviting hotel exterior and lounge ambience at dusk"
+          width="1600"
+          height="1000"
+          fetchpriority="high"
+        />
+        <div class="img-fallback" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M3 11h18M5 11V7a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v4M5 11v6a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-6" />
+          </svg>
+          <span>Deekei Hotel &amp; Spa</span>
+        </div>
+      </div>
+      <div class="hero-overlay" aria-hidden="true"></div>
+
+      <div class="container hero-inner">
+        <div class="hero-content">
+          <span class="hero-label">MUKUYU, MURANG'A · DINING &amp; HOSPITALITY</span>
+          <h1 class="hero-title">Warm Hospitality &amp; Local Flavours in Mukuyu.</h1>
+          <p class="hero-text">
+            A welcoming gathering spot near Mukuyu Market for freshly prepared Kenyan dishes,
+            grilled favourites, social events, and easy WhatsApp ordering and bookings.
+          </p>
+
+          <div class="hero-actions">
+            <a class="btn btn--primary" href="#menu">Explore Sample Menu</a>
+            <a id="hero-whatsapp-btn" class="btn btn--whatsapp" href="https://wa.me/254758032444" target="_blank" rel="noopener noreferrer">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z" />
+              </svg>
+              Order on WhatsApp
+            </a>
+          </div>
+
+          <div class="hero-highlights" aria-label="Highlights">
+            <div class="hero-highlight">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M12 3c2.5 3.5 5 5.6 5 9.5a5 5 0 0 1-10 0c0-2.1 1-3.9 2.5-5.5.2 1.8 1.3 2.5 2.5 2.5-.5-2.3.1-4.6 0-6.5z" />
+              </svg>
+              <span>Local Dining &amp; Grill Favourites</span>
+            </div>
+            <div class="hero-highlight">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2" />
+                <circle cx="9" cy="7" r="4" />
+              </svg>
+              <span>Group Meals &amp; Gatherings</span>
+            </div>
+            <div class="hero-highlight">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z" />
+              </svg>
+              <span>WhatsApp Order Bag &amp; Bookings</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- MENU -->
+    <section class="section section--alt" id="menu" aria-labelledby="menu-heading">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">Kitchen &amp; Drinks</span>
+          <h2 class="section-heading" id="menu-heading">Explore Our Menu</h2>
+          <p class="section-lead">
+            Add multiple dishes to your order bag and send one combined message straight to WhatsApp.
+          </p>
+          <p class="section-note">
+            Preview sample menu &amp; KES pricing — final dishes, photos, and prices to be confirmed by Deekei Hotel &amp; Spa.
+          </p>
+        </div>
+
+        <div class="menu-toolbar">
+          <div class="filter-bar" id="menu-filters" role="group" aria-label="Filter menu by category"></div>
+          <div class="menu-search-wrap">
+            <svg class="menu-search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="11" cy="11" r="8" />
+              <line x1="21" y1="21" x2="16.65" y2="16.65" />
+            </svg>
+            <label for="menu-search" class="sr-only">Search menu dishes</label>
+            <input type="search" id="menu-search" class="menu-search" placeholder="Search dishes (e.g. pork, fish)..." autocomplete="off" />
+          </div>
+        </div>
+
+        <div class="menu-grid" id="menu-grid" aria-live="polite">
+          <div class="menu-empty">
+            <h3>Menu preview</h3>
+            <p>Enable JavaScript to browse and build a WhatsApp order interactively.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- EXPERIENCES / ABOUT -->
+    <section class="section section-divider" id="experiences" aria-labelledby="exp-heading">
+      <div class="container">
+        <div class="story-grid">
+          <div class="story-media img-frame" id="story-img-frame">
+            <img
+              id="story-image"
+              src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=1000&q=80"
+              alt="Freshly plated dishes representing warm hospitality dining"
+              width="1000"
+              height="750"
+              loading="lazy"
+            />
+            <div class="img-fallback" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 3c2.5 3.5 5 5.6 5 9.5a5 5 0 0 1-10 0c0-2.1 1-3.9 2.5-5.5.2 1.8 1.3 2.5 2.5 2.5-.5-2.3.1-4.6 0-6.5z" />
+              </svg>
+              <span>Dining at Deekei</span>
+            </div>
+          </div>
+
+          <div>
+            <span class="section-kicker">ABOUT DEEKEI</span>
+            <h2 class="section-heading" id="exp-heading">A Trusted Mukuyu Landmark for Food &amp; Gatherings.</h2>
+            <div class="story-prose">
+              <p>
+                Located near Mukuyu Market in Murang'a, Deekei Hotel &amp; Spa brings together
+                everyday local dining, welcoming service, and space for family celebrations,
+                meetings, and community gatherings.
+              </p>
+              <p>
+                This preview website shows how guests can browse dishes, send itemized takeaway
+                or dine-in orders, and request bookings directly over WhatsApp—no app download or
+                complicated checkout required.
+              </p>
+            </div>
+            <a class="btn btn--outline" href="#reserve">Request a Booking / Enquiry</a>
+          </div>
+        </div>
+
+        <div class="exp-grid" id="exp-grid">
+          <!-- Generated from CONFIG.experiences -->
+        </div>
+      </div>
+    </section>
+
+    <!-- SAMPLE REVIEWS -->
+    <section class="section section--alt" id="reviews" aria-labelledby="reviews-heading">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">Guest Impressions</span>
+          <h2 class="section-heading" id="reviews-heading">What Guests Say</h2>
+          <p class="reviews-note">
+            Sample testimonials for preview. Real, verified customer feedback will appear here before launch.
+          </p>
+        </div>
+        <div class="reviews-grid" id="reviews-grid">
+          <!-- Remove each "Sample review" tag ONLY when replaced with a genuine review -->
+        </div>
+      </div>
+    </section>
+
+    <!-- RESERVATION / ENQUIRY FORM -->
+    <section class="section section-divider" id="reserve" aria-labelledby="reserve-heading">
+      <div class="container">
+        <div class="reserve-layout">
+          <div>
+            <span class="section-kicker">Tables, Events &amp; Enquiries</span>
+            <h2 class="section-heading" id="reserve-heading">Reserve a Table or Enquire</h2>
+            <p class="section-lead">
+              Book a meal, plan a group gathering, or enquire about hospitality and wellness
+              services directly on WhatsApp.
+            </p>
+            <ul class="reserve-info-list">
+              <li class="reserve-info-item">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <circle cx="12" cy="12" r="9" />
+                  <path d="M12 7v5l3 2" />
+                </svg>
+                <span>Preview schedule: <strong>Mon–Sat 7:00 AM – 8:00 PM</strong>, <strong>Sun 10:00 AM – 8:00 PM</strong> (last booking 1 hour before closing; to be confirmed).</span>
+              </li>
+              <li class="reserve-info-item">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2" />
+                  <circle cx="9" cy="7" r="4" />
+                </svg>
+                <span>
+                  Supports 1 to 20 guests online. Larger group or event?
+                  <a id="reserve-group-link" href="https://wa.me/254758032444" target="_blank" rel="noopener noreferrer">Message on WhatsApp</a>.
+                </span>
+              </li>
+              <li class="reserve-info-item">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z" />
+                </svg>
+                <span>Bookings are confirmed only when the business replies in WhatsApp.</span>
+              </li>
+            </ul>
+          </div>
+
+          <div class="reserve-card">
+            <form id="reservation-form" novalidate>
+              <div class="form-grid">
+                <div class="form-field form-field--full">
+                  <label class="form-label" for="res-type">Enquiry Type <span aria-hidden="true">*</span></label>
+                  <select class="form-select" id="res-type" name="type">
+                    <option value="Table Reservation">Table Reservation</option>
+                    <option value="Group Gathering / Event">Group Gathering / Event</option>
+                    <option value="Rooms / Accommodation Enquiry">Rooms / Accommodation Enquiry</option>
+                    <option value="Spa / Wellness Enquiry">Spa / Wellness Enquiry</option>
+                  </select>
+                </div>
+
+                <div class="form-field form-field--full">
+                  <label class="form-label" for="res-name">Full Name <span aria-hidden="true">*</span></label>
+                  <input class="form-input" type="text" id="res-name" name="name" autocomplete="name" placeholder="e.g. Jane Wanjiku" required minlength="2" aria-describedby="err-name" />
+                  <span class="field-error" id="err-name" role="alert"></span>
+                </div>
+
+                <div class="form-field form-field--full">
+                  <label class="form-label" for="res-phone">Phone Number <span aria-hidden="true">*</span></label>
+                  <input class="form-input" type="tel" id="res-phone" name="phone" autocomplete="tel" inputmode="tel" placeholder="e.g. 0712 345 678 or +254 712 345 678" required aria-describedby="hint-phone err-phone" />
+                  <span class="form-hint" id="hint-phone">Accepts Kenyan (07, 01, +254) or international numbers starting with +.</span>
+                  <span class="field-error" id="err-phone" role="alert"></span>
+                </div>
+
+                <div class="form-field">
+                  <label class="form-label" for="res-date">Date <span aria-hidden="true">*</span></label>
+                  <input class="form-input" type="date" id="res-date" name="date" required aria-describedby="err-date" />
+                  <div class="quick-picks" id="quick-dates" aria-label="Quick date options"></div>
+                  <span class="field-error" id="err-date" role="alert"></span>
+                </div>
+
+                <div class="form-field">
+                  <label class="form-label" for="res-time">Time <span aria-hidden="true">*</span></label>
+                  <input class="form-input" type="time" id="res-time" name="time" required aria-describedby="hint-time err-time" />
+                  <div class="quick-picks" id="quick-times" aria-label="Quick time options"></div>
+                  <span class="form-hint" id="hint-time">Kenya time (last booking 8:00 PM).</span>
+                  <span class="field-error" id="err-time" role="alert"></span>
+                </div>
+
+                <div class="form-field form-field--full">
+                  <label class="form-label" for="res-guests">Number of Guests <span aria-hidden="true">*</span></label>
+                  <input class="form-input" type="number" id="res-guests" name="guests" min="1" max="20" step="1" inputmode="numeric" placeholder="e.g. 4" required aria-describedby="hint-guests err-guests" />
+                  <div class="quick-picks" id="quick-guests" aria-label="Quick guest count options"></div>
+                  <span class="form-hint" id="hint-guests">
+                    1 to 20 guests. For larger groups, please
+                    <a id="reserve-guests-wa" href="https://wa.me/254758032444" target="_blank" rel="noopener noreferrer">message on WhatsApp</a>.
+                  </span>
+                  <span class="field-error" id="err-guests" role="alert"></span>
+                </div>
+
+                <div class="form-field form-field--full">
+                  <label class="form-label" for="res-requests">Special Requests</label>
+                  <textarea class="form-textarea" id="res-requests" name="requests" placeholder="Seating preference, celebration note, dietary needs, or leave blank"></textarea>
+                </div>
+              </div>
+
+              <div class="reserve-submit-row">
+                <button type="submit" class="btn btn--whatsapp" id="res-submit-btn">
+                  Send Request via WhatsApp
+                </button>
+                <p class="reserve-disclaimer">
+                  Preview mode routes test messages to EW Digital Labs' demo WhatsApp number until the business confirms its official line.
+                </p>
+              </div>
+
+              <div class="reserve-result" id="reserve-result" role="status" aria-live="polite" hidden>
+                <strong>Almost done — please send your message in WhatsApp</strong>
+                <p>
+                  Your request is <strong>not confirmed yet</strong>. Send the pre-filled WhatsApp
+                  message; confirmation happens only when the business replies.
+                </p>
+                <a id="reserve-fallback-link" class="reserve-fallback-link" href="#" target="_blank" rel="noopener noreferrer">
+                  Tap here if WhatsApp did not open
+                </a>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="section section--alt" id="contact" aria-labelledby="contact-heading">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">Find Us in Mukuyu</span>
+          <h2 class="section-heading" id="contact-heading">Contact &amp; Location</h2>
+          <p class="section-lead">
+            Reach out for dining, takeaway orders, or group event enquiries in Murang'a.
+          </p>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-card">
+            <h3 class="contact-brand" id="contact-name">Deekei Hotel &amp; Spa</h3>
+
+            <ul class="contact-list">
+              <li class="contact-item">
+                <span class="contact-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" />
+                    <circle cx="12" cy="10" r="3" />
+                  </svg>
+                </span>
+                <div>
+                  <span class="contact-label">Location</span>
+                  <span class="contact-value" id="contact-address">Mukuyu, Mukuyu Market, Murang'a, Kenya.</span>
+                </div>
+              </li>
+
+              <li class="contact-item">
+                <span class="contact-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                    <circle cx="12" cy="12" r="9" />
+                    <path d="M12 7v5l3 2" />
+                  </svg>
+                </span>
+                <div>
+                  <span class="contact-label">Opening Hours (To be confirmed)</span>
+                  <span class="contact-value" id="contact-hours">Mon–Sat: 7:00 AM – 9:00 PM · Sun: 10:00 AM – 9:00 PM</span>
+                  <span class="hours-status" id="hours-status"></span>
+                </div>
+              </li>
+
+              <li class="contact-item">
+                <span class="contact-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
+                  </svg>
+                </span>
+                <div>
+                  <span class="contact-label">Preview Phone (Demo Line)</span>
+                  <div class="contact-value-row">
+                    <a class="contact-value" id="contact-phone" href="tel:+254758032444">+254 758 032 444</a>
+                    <button type="button" class="copy-btn" data-copy-target="contact-phone" aria-label="Copy phone number">Copy</button>
+                  </div>
+                </div>
+              </li>
+
+              <li class="contact-item">
+                <span class="contact-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" />
+                    <polyline points="22,6 12,13 2,6" />
+                  </svg>
+                </span>
+                <div>
+                  <span class="contact-label">Preview Email</span>
+                  <div class="contact-value-row">
+                    <a class="contact-value" id="contact-email" href="mailto:elishawangana@gmail.com">elishawangana@gmail.com</a>
+                    <button type="button" class="copy-btn" data-copy-target="contact-email" aria-label="Copy email address">Copy</button>
+                  </div>
+                </div>
+              </li>
+            </ul>
+
+            <div class="contact-cta">
+              <a id="contact-whatsapp-btn" class="btn btn--whatsapp" style="width:100%;" href="https://wa.me/254758032444" target="_blank" rel="noopener noreferrer">
+                Chat on WhatsApp (Demo)
+              </a>
+              <p class="contact-note">
+                Demo contact belongs to EW Digital Labs for safe proposal testing. Official Deekei Hotel &amp; Spa contact details will be added upon approval.
+              </p>
+            </div>
+          </div>
+
+          <!--
+            REAL GOOGLE MAP EMBED SLOT
+            Replace .map-placeholder below with the official <iframe> embed code
+            from Google Maps (Share -> Embed a map) for Deekei Hotel & Spa before launch.
+          -->
+          <div class="map-placeholder" aria-label="Google Maps location link">
+            <div class="map-placeholder-grid" aria-hidden="true"></div>
+            <div class="map-placeholder-content">
+              <div class="map-icon-wrap" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <polygon points="1 6 1 22 8 18 16 22 23 18 23 2 16 6 8 2 1 6" />
+                  <line x1="8" y1="2" x2="8" y2="18" />
+                  <line x1="16" y1="6" x2="16" y2="22" />
+                </svg>
+              </div>
+              <h3>Deekei Hotel &amp; Spa on Google Maps</h3>
+              <p>
+                Open the exact Google Maps listing in Mukuyu, Mukuyu Market, Murang'a for live
+                directions and verified business photos.
+              </p>
+              <a id="map-search-btn" class="btn btn--primary" href="https://maps.app.goo.gl/AF3twZYP8hhNdL5J9?g_st=ac" target="_blank" rel="noopener noreferrer">
+                Open in Google Maps
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-brand" id="footer-brand">Deekei Hotel &amp; Spa</div>
+          <p class="footer-tagline" id="footer-tagline">Warm Hospitality &amp; Local Flavours in Mukuyu, Murang'a.</p>
+          <a id="footer-whatsapp-btn" class="btn btn--whatsapp" href="https://wa.me/254758032444" target="_blank" rel="noopener noreferrer">
+            Order on WhatsApp
+          </a>
+        </div>
+        <div>
+          <h3 class="footer-heading">Quick Links</h3>
+          <ul class="footer-links">
+            <li><a href="#menu">Menu</a></li>
+            <li><a href="#experiences">Experiences</a></li>
+            <li><a href="#reviews">Reviews</a></li>
+            <li><a href="#reserve">Reserve / Enquire</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="footer-heading">Preview Contact</h3>
+          <ul class="footer-links">
+            <li><a id="footer-phone" href="tel:+254758032444">+254 758 032 444</a></li>
+            <li><a id="footer-email" href="mailto:elishawangana@gmail.com">elishawangana@gmail.com</a></li>
+            <li><a id="footer-wa-link" href="https://wa.me/254758032444" target="_blank" rel="noopener noreferrer">WhatsApp Enquiry</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="footer-heading">Visit Us</h3>
+          <p class="footer-text" id="footer-address">Mukuyu, Mukuyu Market, Murang'a, Kenya.</p>
+          <p class="footer-text" id="footer-hours" style="margin-top:8px;">Mon–Sat: 7:00 AM – 9:00 PM · Sun: 10:00 AM – 9:00 PM</p>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p id="footer-copyright">© 2026 Deekei Hotel &amp; Spa. All rights reserved.</p>
+        <p class="footer-credit">
+          Website preview crafted by
+          <a id="footer-credit-link" href="https://ew-digital-labs.pages.dev/" target="_blank" rel="noopener noreferrer">EW Digital Labs</a>.
+        </p>
+      </div>
+      <p class="footer-note">
+        Client proposal preview. Sample menu, prices, testimonials, and representative photography are placeholders until confirmed and replaced with Deekei Hotel &amp; Spa's official details and photos.
+      </p>
+    </div>
+  </footer>
+
+  <!-- Floating compact order bag bar -->
+  <div class="floating-bag-bar" id="floating-bag-bar" role="region" aria-label="Your order bag" hidden>
+    <div class="floating-bag-meta">
+      <span class="floating-bag-count" id="floating-bag-count">0 items</span>
+      <span class="floating-bag-total" id="floating-bag-total">KES 0</span>
+    </div>
+    <button type="button" class="btn btn--primary" id="open-bag-btn">View Order</button>
+  </div>
+
+  <!-- Slide-out WhatsApp Order Bag Drawer -->
+  <div class="bag-backdrop" id="bag-backdrop" hidden></div>
+  <aside class="bag-drawer" id="bag-drawer" role="dialog" aria-modal="true" aria-labelledby="bag-drawer-title" hidden>
+    <div class="bag-header">
+      <h2 class="bag-title" id="bag-drawer-title">Your Order</h2>
+      <button type="button" class="bag-close-btn" id="bag-close-btn" aria-label="Close order bag">&times;</button>
+    </div>
+    <div class="bag-body">
+      <p class="bag-empty" id="bag-empty">Your order bag is empty. Add dishes from the menu to send one combined WhatsApp order.</p>
+      <ul class="bag-list" id="bag-list"></ul>
+      <div id="bag-options" hidden>
+        <div class="bag-fulfillment" role="group" aria-label="Order method">
+          <button type="button" class="bag-mode-btn" data-mode="Pickup" aria-pressed="true">Pickup</button>
+          <button type="button" class="bag-mode-btn" data-mode="Delivery" aria-pressed="false">Delivery</button>
+        </div>
+        <div class="form-field" id="bag-location-field" style="margin-top:14px;" hidden>
+          <label class="form-label" for="bag-delivery-area">Delivery area / landmark</label>
+          <input type="text" class="form-input" id="bag-delivery-area" placeholder="e.g. Mukuyu Market, Kiharu Estate" />
+        </div>
+        <div class="form-field" style="margin-top:14px;">
+          <label class="form-label" for="bag-notes">Order notes (optional)</label>
+          <textarea class="form-textarea" id="bag-notes" style="min-height:76px;" placeholder="e.g. Extra kachumbari, mild spice"></textarea>
+        </div>
+      </div>
+    </div>
+    <div class="bag-footer" id="bag-footer" hidden>
+      <div class="bag-summary-row">
+        <span>Estimated Subtotal</span>
+        <span id="bag-subtotal">KES 0</span>
+      </div>
+      <p class="bag-disclaimer">Final total, availability, and any delivery fee are confirmed when the business replies on WhatsApp.</p>
+      <button type="button" class="btn btn--whatsapp" id="bag-submit-btn">Send Order via WhatsApp</button>
+      <a id="bag-fallback-link" class="bag-fallback-link" href="#" target="_blank" rel="noopener noreferrer" hidden>Tap here if WhatsApp did not open</a>
+      <button type="button" class="bag-clear-btn" id="bag-clear-btn">Clear order bag</button>
+    </div>
+  </aside>
+
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden>
+    <span id="toast-text"></span>
+    <button type="button" id="toast-action">View Order</button>
+  </div>
+
+  <script>
+    (function () {
+      "use strict";
+
+      /* =====================================================================
+         CENTRAL CONFIG OBJECT
+         Swap these values for another client to rebrand the entire site.
+         NOTE: Update static <title>, meta tags, and commented JSON-LD above too.
+         PHOTO NOTE: Replace these representative Unsplash URLs with Deekei
+         Hotel & Spa's approved original photos before live launch.
+         Public directory reference phone (NOT wired live during preview):
+         +254 700 173 251 (verify directly with the owner first).
+         ===================================================================== */
+      const CONFIG = {
+        name: "Deekei Hotel & Spa",
+        tagline: "Warm Hospitality & Local Flavours in Mukuyu, Murang'a.",
+        location: "Mukuyu, Mukuyu Market, Murang'a, Kenya.",
+        googleMapsUrl: "https://maps.app.goo.gl/AF3twZYP8hhNdL5J9?g_st=ac",
+        hoursDisplay: "Mon–Sat: 7:00 AM – 9:00 PM · Sun: 10:00 AM – 9:00 PM",
+        // Demo WhatsApp/phone belongs to EW Digital Labs so preview testing never messages the real business
+        phoneDisplay: "+254 758 032 444",
+        phoneHref: "+254758032444",
+        whatsapp: "254758032444",
+        email: "elishawangana@gmail.com",
+        currency: "KES",
+        timezone: "Africa/Nairobi",
+        // Day-of-week schedule (0 = Sunday, 1 = Monday ... 6 = Saturday)
+        schedule: {
+          0: { open: "10:00", lastBooking: "20:00", close: "21:00", openLabel: "10:00 AM", lastLabel: "8:00 PM", closeLabel: "9:00 PM" },
+          1: { open: "07:00", lastBooking: "20:00", close: "21:00", openLabel: "7:00 AM", lastLabel: "8:00 PM", closeLabel: "9:00 PM" },
+          2: { open: "07:00", lastBooking: "20:00", close: "21:00", openLabel: "7:00 AM", lastLabel: "8:00 PM", closeLabel: "9:00 PM" },
+          3: { open: "07:00", lastBooking: "20:00", close: "21:00", openLabel: "7:00 AM", lastLabel: "8:00 PM", closeLabel: "9:00 PM" },
+          4: { open: "07:00", lastBooking: "20:00", close: "21:00", openLabel: "7:00 AM", lastLabel: "8:00 PM", closeLabel: "9:00 PM" },
+          5: { open: "07:00", lastBooking: "20:00", close: "21:00", openLabel: "7:00 AM", lastLabel: "8:00 PM", closeLabel: "9:00 PM" },
+          6: { open: "07:00", lastBooking: "20:00", close: "21:00", openLabel: "7:00 AM", lastLabel: "8:00 PM", closeLabel: "9:00 PM" }
+        },
+        developer: {
+          name: "EW Digital Labs",
+          url: "https://ew-digital-labs.pages.dev/"
+        },
+        images: {
+          hero: {
+            url: "https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&w=1600&q=80",
+            alt: "Warm inviting hotel exterior and lounge ambience at dusk"
+          },
+          story: {
+            url: "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=1000&q=80",
+            alt: "Freshly plated dishes representing warm hospitality dining"
+          }
+        },
+        categories: ["All", "Starters", "Main Dishes", "Drinks", "Desserts"],
+        // Representative sample menu aligned with Deekei's locally known dishes — verify before launch
+        menuItems: [
+          {
+            id: "beef-samosa-trio",
+            category: "Starters",
+            name: "Golden Beef Samosa Trio",
+            price: 300,
+            badge: "Popular",
+            description: "Three crispy golden samosas filled with well-seasoned minced beef.",
+            image: "https://images.unsplash.com/photo-1601050690294-397f3c324515?auto=format&fit=crop&w=800&q=80",
+            alt: "Crispy golden fried beef samosas plated as a starter"
+          },
+          {
+            id: "crispy-masala-chips",
+            category: "Starters",
+            name: "Crispy Masala Chips",
+            price: 350,
+            badge: "Spicy",
+            description: "Golden chips tossed in a bold blend of Kenyan masala spices.",
+            image: "https://images.unsplash.com/photo-1541592106381-b31e9677c0e5?auto=format&fit=crop&w=800&q=80",
+            alt: "Golden crispy masala chips seasoned with warm spices"
+          },
+          {
+            id: "signature-pork-ugali",
+            category: "Main Dishes",
+            name: "Signature Fried Pork & Ugali",
+            price: 750,
+            badge: "House Pick",
+            description: "Tender pan-fried pork served hot with fresh ugali and kachumbari.",
+            image: "https://images.unsplash.com/photo-1529193591184-b1d58069ecdd?auto=format&fit=crop&w=800&q=80",
+            alt: "Grilled and seared pork dish served hot from the kitchen"
+          },
+          {
+            id: "grilled-fish-fillet-rice",
+            category: "Main Dishes",
+            name: "Grilled Fish Fillet & Herb Rice",
+            price: 850,
+            badge: "Chef's Pick",
+            description: "Lightly seasoned grilled fish fillet paired with fluffy steamed rice.",
+            image: "https://images.unsplash.com/photo-1519708227418-c8fd9a32b7a2?auto=format&fit=crop&w=800&q=80",
+            alt: "Seared grilled fish fillet served alongside fresh rice and greens"
+          },
+          {
+            id: "nyama-choma-platter",
+            category: "Main Dishes",
+            name: "Nyama Choma Platter (½ Kg)",
+            price: 900,
+            badge: "Popular",
+            description: "Charcoal-grilled meat cooked to order with ugali and garden salad.",
+            image: "https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=800&q=80",
+            alt: "Charcoal-grilled meat platter seared over smoky embers"
+          },
+          {
+            id: "spiced-chicken-pilau",
+            category: "Main Dishes",
+            name: "Spiced Chicken & Pilau",
+            price: 650,
+            badge: "Popular",
+            description: "Aromatic Kenyan pilau rice served with tender roasted chicken.",
+            image: "https://images.unsplash.com/photo-1630409346824-4f0e7b080087?auto=format&fit=crop&w=800&q=80",
+            alt: "Aromatic spiced pilau rice bowl served with grilled chicken"
+          },
+          {
+            id: "passion-mint-mojito",
+            category: "Drinks",
+            name: "Fresh Passion & Mint Mojito",
+            price: 250,
+            badge: "Refreshing",
+            description: "Chilled passion fruit mocktail finished with fresh mint leaves.",
+            image: "https://images.unsplash.com/photo-1513558161293-cdaf765ed2fd?auto=format&fit=crop&w=800&q=80",
+            alt: "Chilled glass of fresh passion fruit and mint drink"
+          },
+          {
+            id: "spiced-kenyan-dawa",
+            category: "Drinks",
+            name: "Spiced Kenyan Dawa",
+            price: 220,
+            badge: "Hot",
+            description: "Warming ginger, citrus, and honey infusion brewed fresh to order.",
+            image: "https://images.unsplash.com/photo-1597318181409-cf64d0b5d8a2?auto=format&fit=crop&w=800&q=80",
+            alt: "Warm steaming cup of spiced Kenyan citrus dawa"
+          }
+        ],
+        experiences: [
+          {
+            title: "Dining & Takeaway Kitchen",
+            description: "Showcasing Deekei's locally loved pork, samosas, grilled meat, fish fillets, and rice dishes with effortless WhatsApp ordering.",
+            note: "Representative photo · Final menu to be confirmed",
+            image: "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=800&q=80",
+            alt: "Warm restaurant interior dining tables",
+            cta: "Browse sample menu",
+            href: "#menu"
+          },
+          {
+            title: "Events & Group Gatherings",
+            description: "Dedicated enquiry flow for family celebrations, graduation dinners, community meetings, and group meals in Mukuyu.",
+            note: "Packages & seating capacity to be confirmed",
+            image: "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=800&q=80",
+            alt: "Grilled feast spread suitable for group events",
+            cta: "Enquire for an event",
+            href: "#reserve"
+          },
+          {
+            title: "Wellness & Spa Enquiries",
+            description: "Ready-made section for spa, relaxation, or accommodation enquiries once official services and rates are confirmed by management.",
+            note: "Availability & offerings to be confirmed",
+            image: "https://images.unsplash.com/photo-1540555700478-4be289fbecef?auto=format&fit=crop&w=800&q=80",
+            alt: "Serene spa and wellness atmosphere placeholder",
+            cta: "Send an enquiry",
+            href: "#reserve"
+          }
+        ],
+        /* SAMPLE REVIEWS ONLY — remove tag ONLY when replaced with real, verified reviews */
+        reviews: [
+          {
+            name: "Peter Njenga",
+            location: "Mukuyu, Murang'a",
+            isSample: true,
+            text: "Great pork dishes and generous samosas whenever we stop by with friends after work."
+          },
+          {
+            name: "Grace Muthoni",
+            location: "Murang'a Town",
+            isSample: true,
+            text: "Being able to build an order and send it straight on WhatsApp makes takeaway so much easier."
+          },
+          {
+            name: "David Kamau",
+            location: "Murang'a",
+            isSample: true,
+            text: "Convenient spot near Mukuyu Market for family gatherings and quick lunch meetups."
+          }
+        ]
+      };
+
+      function buildWhatsAppUrl(message) {
+        return "https://wa.me/" + CONFIG.whatsapp + "?text=" + encodeURIComponent(message);
+      }
+
+      const MESSAGES = {
+        order: "Hello " + CONFIG.name + "! (Preview Demo) I would like to place an order.",
+        enquiry: "Hello " + CONFIG.name + "! (Preview Demo) I have an enquiry.",
+        dish: function (item) {
+          return (
+            "Hello " + CONFIG.name + "! (Preview Demo) I would like to order " +
+            item.name + " (" + CONFIG.currency + " " + item.price + "). Please confirm availability and the total."
+          );
+        }
+      };
+
+      function setText(id, value) {
+        const el = document.getElementById(id);
+        if (el) el.textContent = value;
+      }
+
+      function attachImageFallback(imgEl, frameEl) {
+        if (!imgEl || !frameEl) return;
+        const markError = function () { frameEl.classList.add("has-error"); };
+        imgEl.addEventListener("error", markError);
+        if (imgEl.complete && imgEl.naturalWidth === 0) markError();
+      }
+
+      function createSvg(paths, viewBox) {
+        const ns = "http://www.w3.org/2000/svg";
+        const svg = document.createElementNS(ns, "svg");
+        svg.setAttribute("viewBox", viewBox || "0 0 24 24");
+        svg.setAttribute("aria-hidden", "true");
+        paths.forEach(function (attrs) {
+          const el = document.createElementNS(ns, attrs.tag || "path");
+          Object.keys(attrs).forEach(function (k) {
+            if (k !== "tag") el.setAttribute(k, attrs[k]);
+          });
+          svg.appendChild(el);
+        });
+        return svg;
+      }
+
+      function createWhatsAppIcon() {
+        return createSvg([{
+          tag: "path",
+          d: "M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z",
+          fill: "none", stroke: "currentColor", "stroke-width": "2", "stroke-linecap": "round", "stroke-linejoin": "round"
+        }]);
+      }
+
+      function hydrateBusinessDetails() {
+        setText("nav-brand", CONFIG.name);
+        setText("contact-name", CONFIG.name);
+        setText("contact-address", CONFIG.location);
+        setText("contact-hours", CONFIG.hoursDisplay);
+        setText("footer-brand", CONFIG.name);
+        setText("footer-tagline", CONFIG.tagline);
+        setText("footer-address", CONFIG.location);
+        setText("footer-hours", CONFIG.hoursDisplay);
+
+        ["contact-phone", "footer-phone"].forEach(function (id) {
+          const el = document.getElementById(id);
+          if (el) { el.href = "tel:" + CONFIG.phoneHref; el.textContent = CONFIG.phoneDisplay; }
+        });
+        ["contact-email", "footer-email"].forEach(function (id) {
+          const el = document.getElementById(id);
+          if (el) { el.href = "mailto:" + CONFIG.email; el.textContent = CONFIG.email; }
+        });
+
+        const orderUrl = buildWhatsAppUrl(MESSAGES.order);
+        const enquiryUrl = buildWhatsAppUrl(MESSAGES.enquiry);
+        ["nav-order-btn", "mobile-order-btn", "hero-whatsapp-btn"].forEach(function (id) {
+          const el = document.getElementById(id);
+          if (el) el.href = orderUrl;
+        });
+        ["contact-whatsapp-btn", "footer-whatsapp-btn", "footer-wa-link", "reserve-group-link", "reserve-guests-wa"].forEach(function (id) {
+          const el = document.getElementById(id);
+          if (el) el.href = enquiryUrl;
+        });
+
+        const mapBtn = document.getElementById("map-search-btn");
+        if (mapBtn) mapBtn.href = CONFIG.googleMapsUrl;
+
+        const creditLink = document.getElementById("footer-credit-link");
+        if (creditLink) { creditLink.href = CONFIG.developer.url; creditLink.textContent = CONFIG.developer.name; }
+
+        setText("footer-copyright", "© " + new Date().getFullYear() + " " + CONFIG.name + ". All rights reserved.");
+
+        const heroImg = document.getElementById("hero-image");
+        if (heroImg) { heroImg.src = CONFIG.images.hero.url; heroImg.alt = CONFIG.images.hero.alt; attachImageFallback(heroImg, document.getElementById("hero-img-frame")); }
+        const storyImg = document.getElementById("story-image");
+        if (storyImg) { storyImg.src = CONFIG.images.story.url; storyImg.alt = CONFIG.images.story.alt; attachImageFallback(storyImg, document.getElementById("story-img-frame")); }
+      }
+
+      function initNavigation() {
+        const header = document.getElementById("site-header");
+        const hamburger = document.getElementById("hamburger-btn");
+        const mobileMenu = document.getElementById("mobile-menu");
+        const backdrop = document.getElementById("mobile-backdrop");
+        if (!hamburger || !mobileMenu || !backdrop) return;
+        let isOpen = false;
+
+        function onScroll() { if (header) header.classList.toggle("is-scrolled", window.scrollY > 12); }
+        window.addEventListener("scroll", onScroll, { passive: true });
+        onScroll();
+
+        function openMenu() {
+          isOpen = true;
+          mobileMenu.hidden = false;
+          backdrop.hidden = false;
+          hamburger.setAttribute("aria-expanded", "true");
+          void mobileMenu.offsetWidth;
+          mobileMenu.classList.add("is-open");
+          backdrop.classList.add("is-open");
+          document.body.style.overflow = "hidden";
+        }
+
+        function closeMenu(restoreFocus) {
+          if (!isOpen) return;
+          isOpen = false;
+          hamburger.setAttribute("aria-expanded", "false");
+          mobileMenu.classList.remove("is-open");
+          backdrop.classList.remove("is-open");
+          document.body.style.overflow = "";
+          window.setTimeout(function () { if (!isOpen) { mobileMenu.hidden = true; backdrop.hidden = true; } }, 220);
+          if (restoreFocus) hamburger.focus();
+        }
+
+        hamburger.addEventListener("click", function () { if (isOpen) closeMenu(false); else openMenu(); });
+        backdrop.addEventListener("click", function () { closeMenu(false); });
+        mobileMenu.querySelectorAll("a").forEach(function (link) { link.addEventListener("click", function () { closeMenu(false); }); });
+        document.addEventListener("keydown", function (event) { if (event.key === "Escape" && isOpen) closeMenu(true); });
+        window.addEventListener("resize", function () { if (window.innerWidth >= 900 && isOpen) closeMenu(false); });
+      }
+
+      function initExperiences() {
+        const grid = document.getElementById("exp-grid");
+        if (!grid) return;
+        grid.innerHTML = "";
+        CONFIG.experiences.forEach(function (exp) {
+          const card = document.createElement("article");
+          card.className = "exp-card";
+
+          const frame = document.createElement("div");
+          frame.className = "exp-card-img img-frame";
+          const img = document.createElement("img");
+          img.src = exp.image; img.alt = exp.alt; img.width = 800; img.height = 600; img.loading = "lazy"; img.decoding = "async";
+          const fallback = document.createElement("div");
+          fallback.className = "img-fallback";
+          const span = document.createElement("span");
+          span.textContent = exp.title;
+          fallback.appendChild(span);
+          frame.appendChild(img); frame.appendChild(fallback);
+          attachImageFallback(img, frame);
+
+          const body = document.createElement("div");
+          body.className = "exp-card-body";
+          const title = document.createElement("h3"); title.className = "exp-card-title"; title.textContent = exp.title;
+          const desc = document.createElement("p"); desc.className = "exp-card-desc"; desc.textContent = exp.description;
+          const note = document.createElement("span"); note.className = "exp-note"; note.textContent = exp.note;
+          const link = document.createElement("a"); link.className = "exp-link"; link.href = exp.href; link.textContent = exp.cta + " →";
+
+          body.appendChild(title); body.appendChild(desc); body.appendChild(note); body.appendChild(link);
+          card.appendChild(frame); card.appendChild(body);
+          grid.appendChild(card);
+        });
+      }
+
+      function initOrderExperience() {
+        const filtersContainer = document.getElementById("menu-filters");
+        const searchInput = document.getElementById("menu-search");
+        const grid = document.getElementById("menu-grid");
+        const floatingBar = document.getElementById("floating-bag-bar");
+        const floatingCount = document.getElementById("floating-bag-count");
+        const floatingTotal = document.getElementById("floating-bag-total");
+        const openBagBtn = document.getElementById("open-bag-btn");
+        const bagDrawer = document.getElementById("bag-drawer");
+        const bagBackdrop = document.getElementById("bag-backdrop");
+        const bagCloseBtn = document.getElementById("bag-close-btn");
+        const bagEmpty = document.getElementById("bag-empty");
+        const bagList = document.getElementById("bag-list");
+        const bagOptions = document.getElementById("bag-options");
+        const bagFooter = document.getElementById("bag-footer");
+        const bagSubtotal = document.getElementById("bag-subtotal");
+        const bagLocationField = document.getElementById("bag-location-field");
+        const bagDeliveryInput = document.getElementById("bag-delivery-area");
+        const bagNotesInput = document.getElementById("bag-notes");
+        const bagSubmitBtn = document.getElementById("bag-submit-btn");
+        const bagFallbackLink = document.getElementById("bag-fallback-link");
+        const bagClearBtn = document.getElementById("bag-clear-btn");
+        const toastEl = document.getElementById("toast");
+        const toastText = document.getElementById("toast-text");
+        const toastAction = document.getElementById("toast-action");
+        if (!filtersContainer || !grid) return;
+
+        const STORAGE_KEY = "deekei_hotel_order_bag_v1";
+        let activeCategory = "All";
+        let searchQuery = "";
+        let orderMode = "Pickup";
+        let isDrawerOpen = false;
+        let toastTimer = null;
+        let cart = {};
+
+        try {
+          const saved = window.localStorage.getItem(STORAGE_KEY);
+          if (saved) {
+            const parsed = JSON.parse(saved);
+            CONFIG.menuItems.forEach(function (item) {
+              const qty = parseInt(parsed && parsed[item.id], 10);
+              if (qty > 0 && qty <= 50) cart[item.id] = qty;
+            });
+          }
+        } catch (_err) { cart = {}; }
+
+        function saveCart() {
+          try { window.localStorage.setItem(STORAGE_KEY, JSON.stringify(cart)); } catch (_err) {}
+        }
+
+        function formatPrice(amount) { return CONFIG.currency + " " + amount.toLocaleString("en-KE"); }
+
+        function getCartStats() {
+          let count = 0; let subtotal = 0;
+          CONFIG.menuItems.forEach(function (item) {
+            const qty = cart[item.id] || 0;
+            if (qty > 0) { count += qty; subtotal += qty * item.price; }
+          });
+          return { count: count, subtotal: subtotal };
+        }
+
+        function showToast(msg) {
+          if (!toastEl || !toastText) return;
+          toastText.textContent = msg;
+          toastEl.hidden = false;
+          void toastEl.offsetWidth;
+          toastEl.classList.add("is-visible");
+          if (toastTimer) window.clearTimeout(toastTimer);
+          toastTimer = window.setTimeout(function () {
+            toastEl.classList.remove("is-visible");
+            window.setTimeout(function () { if (!toastEl.classList.contains("is-visible")) toastEl.hidden = true; }, 220);
+          }, 3000);
+        }
+
+        function updateQuantity(itemId, delta) {
+          const item = CONFIG.menuItems.find(function (m) { return m.id === itemId; });
+          if (!item) return;
+          const next = (cart[itemId] || 0) + delta;
+          if (next <= 0) delete cart[itemId]; else cart[itemId] = Math.min(next, 50);
+          saveCart(); syncCartUI(); renderMenuItems();
+          if (delta > 0 && !isDrawerOpen) showToast("Added " + item.name);
+        }
+
+        function buildBagMessage() {
+          const lines = ["Hello " + CONFIG.name + "! (Preview Demo)", "I would like to place an order:"];
+          let subtotal = 0;
+          CONFIG.menuItems.forEach(function (item) {
+            const qty = cart[item.id] || 0;
+            if (qty > 0) {
+              const t = qty * item.price; subtotal += t;
+              lines.push("- " + qty + "x " + item.name + " (" + formatPrice(t) + ")");
+            }
+          });
+          lines.push("", "Estimated Subtotal: " + formatPrice(subtotal), "Order Type: " + orderMode);
+          if (orderMode === "Delivery") {
+            lines.push("Delivery Area: " + ((bagDeliveryInput && bagDeliveryInput.value.trim()) || "To be shared"));
+          }
+          const notes = bagNotesInput ? bagNotesInput.value.trim() : "";
+          if (notes) lines.push("Notes: " + notes);
+          lines.push("Please confirm availability and final total. Thank you!");
+          return lines.join("\n");
+        }
+
+        function syncCartUI() {
+          const stats = getCartStats();
+          if (floatingBar && floatingCount && floatingTotal) {
+            floatingCount.textContent = stats.count + (stats.count === 1 ? " item in order" : " items in order");
+            floatingTotal.textContent = formatPrice(stats.subtotal);
+            if (stats.count > 0 && !isDrawerOpen) {
+              floatingBar.hidden = false; void floatingBar.offsetWidth; floatingBar.classList.add("is-visible");
+            } else {
+              floatingBar.classList.remove("is-visible");
+              window.setTimeout(function () { if (!floatingBar.classList.contains("is-visible")) floatingBar.hidden = true; }, 220);
+            }
+          }
+          if (!bagList || !bagEmpty || !bagOptions || !bagFooter || !bagSubtotal) return;
+          bagList.innerHTML = "";
+          if (bagFallbackLink) bagFallbackLink.hidden = true;
+          if (stats.count === 0) { bagEmpty.hidden = false; bagOptions.hidden = true; bagFooter.hidden = true; return; }
+          bagEmpty.hidden = true; bagOptions.hidden = false; bagFooter.hidden = false;
+          bagSubtotal.textContent = formatPrice(stats.subtotal);
+
+          CONFIG.menuItems.forEach(function (item) {
+            const qty = cart[item.id] || 0;
+            if (qty <= 0) return;
+            const li = document.createElement("li"); li.className = "bag-item";
+            const top = document.createElement("div"); top.className = "bag-item-top";
+            const nm = document.createElement("div"); nm.className = "bag-item-name"; nm.textContent = item.name;
+            const pr = document.createElement("div"); pr.className = "bag-item-price"; pr.textContent = formatPrice(qty * item.price);
+            top.appendChild(nm); top.appendChild(pr);
+
+            const ctrls = document.createElement("div"); ctrls.className = "bag-item-controls";
+            const stp = document.createElement("div"); stp.className = "bag-stepper";
+            const dec = document.createElement("button"); dec.type = "button"; dec.textContent = "−"; dec.setAttribute("aria-label", "Decrease quantity of " + item.name);
+            dec.addEventListener("click", function () { updateQuantity(item.id, -1); });
+            const val = document.createElement("span"); val.textContent = String(qty);
+            const inc = document.createElement("button"); inc.type = "button"; inc.textContent = "+"; inc.setAttribute("aria-label", "Increase quantity of " + item.name);
+            inc.addEventListener("click", function () { updateQuantity(item.id, 1); });
+            stp.appendChild(dec); stp.appendChild(val); stp.appendChild(inc);
+
+            const rem = document.createElement("button"); rem.type = "button"; rem.className = "bag-remove-btn"; rem.textContent = "Remove";
+            rem.addEventListener("click", function () { delete cart[item.id]; saveCart(); syncCartUI(); renderMenuItems(); });
+            ctrls.appendChild(stp); ctrls.appendChild(rem);
+            li.appendChild(top); li.appendChild(ctrls); bagList.appendChild(li);
+          });
+        }
+
+        function openDrawer() {
+          if (!bagDrawer || !bagBackdrop) return;
+          isDrawerOpen = true; bagDrawer.hidden = false; bagBackdrop.hidden = false;
+          void bagDrawer.offsetWidth; bagDrawer.classList.add("is-open"); bagBackdrop.classList.add("is-open");
+          document.body.style.overflow = "hidden"; syncCartUI();
+          if (bagCloseBtn) bagCloseBtn.focus();
+        }
+
+        function closeDrawer() {
+          if (!isDrawerOpen || !bagDrawer || !bagBackdrop) return;
+          isDrawerOpen = false; bagDrawer.classList.remove("is-open"); bagBackdrop.classList.remove("is-open");
+          document.body.style.overflow = "";
+          window.setTimeout(function () { if (!isDrawerOpen) { bagDrawer.hidden = true; bagBackdrop.hidden = true; } }, 260);
+          syncCartUI();
+        }
+
+        if (openBagBtn) openBagBtn.addEventListener("click", openDrawer);
+        if (toastAction) toastAction.addEventListener("click", openDrawer);
+        if (bagCloseBtn) bagCloseBtn.addEventListener("click", closeDrawer);
+        if (bagBackdrop) bagBackdrop.addEventListener("click", closeDrawer);
+        document.addEventListener("keydown", function (e) { if (e.key === "Escape" && isDrawerOpen) closeDrawer(); });
+
+        document.querySelectorAll(".bag-mode-btn").forEach(function (btn) {
+          btn.addEventListener("click", function () {
+            orderMode = btn.getAttribute("data-mode") || "Pickup";
+            document.querySelectorAll(".bag-mode-btn").forEach(function (o) { o.setAttribute("aria-pressed", String(o === btn)); });
+            if (bagLocationField) bagLocationField.hidden = orderMode !== "Delivery";
+          });
+        });
+
+        if (bagClearBtn) bagClearBtn.addEventListener("click", function () { cart = {}; saveCart(); syncCartUI(); renderMenuItems(); });
+        if (bagSubmitBtn) bagSubmitBtn.addEventListener("click", function () {
+          if (getCartStats().count === 0) return;
+          const url = buildWhatsAppUrl(buildBagMessage());
+          if (bagFallbackLink) { bagFallbackLink.href = url; bagFallbackLink.hidden = false; }
+          window.open(url, "_blank", "noopener,noreferrer");
+        });
+
+        function renderFilters() {
+          filtersContainer.innerHTML = "";
+          CONFIG.categories.forEach(function (cat) {
+            const count = cat === "All" ? CONFIG.menuItems.length : CONFIG.menuItems.filter(function (i) { return i.category === cat; }).length;
+            const btn = document.createElement("button");
+            btn.type = "button"; btn.className = "filter-btn";
+            btn.setAttribute("data-category", cat);
+            btn.setAttribute("aria-pressed", String(cat === activeCategory));
+            btn.appendChild(document.createTextNode(cat));
+            const cs = document.createElement("span"); cs.className = "filter-count"; cs.textContent = "(" + count + ")";
+            btn.appendChild(cs);
+            btn.addEventListener("click", function () {
+              activeCategory = cat;
+              filtersContainer.querySelectorAll(".filter-btn").forEach(function (b) { b.setAttribute("aria-pressed", String(b.getAttribute("data-category") === activeCategory)); });
+              renderMenuItems();
+            });
+            filtersContainer.appendChild(btn);
+          });
+        }
+
+        if (searchInput) searchInput.addEventListener("input", function () { searchQuery = searchInput.value.trim().toLowerCase(); renderMenuItems(); });
+
+        function renderMenuItems() {
+          grid.innerHTML = "";
+          const items = CONFIG.menuItems.filter(function (item) {
+            if (activeCategory !== "All" && item.category !== activeCategory) return false;
+            if (!searchQuery) return true;
+            return (item.name + " " + item.description + " " + item.category + " " + item.badge).toLowerCase().indexOf(searchQuery) !== -1;
+          });
+
+          if (!items.length) {
+            const empty = document.createElement("div"); empty.className = "menu-empty";
+            const h = document.createElement("h3"); h.textContent = searchQuery ? "No dishes match “" + searchQuery + "”" : "No dishes in " + activeCategory + " yet";
+            const p = document.createElement("p"); p.textContent = "Try another keyword or switch categories to explore the sample menu.";
+            const rst = document.createElement("button"); rst.type = "button"; rst.className = "btn btn--outline"; rst.textContent = "Show all dishes";
+            rst.addEventListener("click", function () { activeCategory = "All"; searchQuery = ""; if (searchInput) searchInput.value = ""; renderFilters(); renderMenuItems(); });
+            empty.appendChild(h); empty.appendChild(p); empty.appendChild(rst); grid.appendChild(empty); return;
+          }
+
+          items.forEach(function (item, idx) {
+            const card = document.createElement("article"); card.className = "menu-card"; card.style.animationDelay = Math.min(idx * 40, 200) + "ms";
+            const frame = document.createElement("div"); frame.className = "menu-card-img img-frame";
+            const img = document.createElement("img"); img.src = item.image; img.alt = item.alt; img.width = 800; img.height = 600; img.loading = "lazy"; img.decoding = "async";
+            const fb = document.createElement("div"); fb.className = "img-fallback"; fb.setAttribute("aria-hidden", "true");
+            const fbt = document.createElement("span"); fbt.textContent = item.name; fb.appendChild(fbt);
+            frame.appendChild(img); frame.appendChild(fb); attachImageFallback(img, frame);
+
+            const body = document.createElement("div"); body.className = "menu-card-body";
+            const meta = document.createElement("div"); meta.className = "menu-card-meta";
+            const c = document.createElement("span"); c.className = "menu-category"; c.textContent = item.category;
+            const b = document.createElement("span"); b.className = "menu-badge"; b.textContent = item.badge;
+            meta.appendChild(c); meta.appendChild(b);
+
+            const t = document.createElement("h3"); t.className = "menu-card-title"; t.textContent = item.name;
+            const d = document.createElement("p"); d.className = "menu-card-desc"; d.textContent = item.description;
+            const footer = document.createElement("div"); footer.className = "menu-card-footer";
+            const price = document.createElement("div"); price.className = "menu-price"; price.textContent = formatPrice(item.price);
+            const actions = document.createElement("div"); actions.className = "menu-card-actions";
+
+            const qty = cart[item.id] || 0;
+            if (qty > 0) {
+              const inline = document.createElement("div"); inline.className = "qty-inline";
+              const dec = document.createElement("button"); dec.type = "button"; dec.className = "qty-btn"; dec.textContent = "−"; dec.setAttribute("aria-label", "Remove one " + item.name);
+              dec.addEventListener("click", function () { updateQuantity(item.id, -1); });
+              const qt = document.createElement("span"); qt.className = "qty-value"; qt.textContent = qty + " in order";
+              const inc = document.createElement("button"); inc.type = "button"; inc.className = "qty-btn"; inc.textContent = "+"; inc.setAttribute("aria-label", "Add another " + item.name);
+              inc.addEventListener("click", function () { updateQuantity(item.id, 1); });
+              inline.appendChild(dec); inline.appendChild(qt); inline.appendChild(inc); actions.appendChild(inline);
+            } else {
+              const addBtn = document.createElement("button"); addBtn.type = "button"; addBtn.className = "btn btn--add-order"; addBtn.textContent = "Add to Order";
+              addBtn.addEventListener("click", function () { updateQuantity(item.id, 1); });
+              actions.appendChild(addBtn);
+            }
+
+            const direct = document.createElement("a"); direct.className = "menu-direct-link"; direct.href = buildWhatsAppUrl(MESSAGES.dish(item)); direct.target = "_blank"; direct.rel = "noopener noreferrer";
+            direct.appendChild(createWhatsAppIcon()); direct.appendChild(document.createTextNode("Order just this on WhatsApp"));
+            actions.appendChild(direct);
+            footer.appendChild(price); footer.appendChild(actions);
+            body.appendChild(meta); body.appendChild(t); body.appendChild(d); body.appendChild(footer);
+            card.appendChild(frame); card.appendChild(body); grid.appendChild(card);
+          });
+        }
+
+        renderFilters(); renderMenuItems(); syncCartUI();
+      }
+
+      function initReviews() {
+        const grid = document.getElementById("reviews-grid");
+        if (!grid) return;
+        grid.innerHTML = "";
+        CONFIG.reviews.forEach(function (rev) {
+          const card = document.createElement("article"); card.className = "review-card";
+          const top = document.createElement("div"); top.className = "review-top";
+          const stars = document.createElement("div"); stars.className = "review-stars"; stars.setAttribute("role", "img"); stars.setAttribute("aria-label", "5 out of 5 stars");
+          for (let i = 0; i < 5; i += 1) stars.appendChild(createSvg([{ tag: "polygon", points: "12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" }]));
+          top.appendChild(stars);
+          if (rev.isSample) { const tag = document.createElement("span"); tag.className = "sample-tag"; tag.textContent = "Sample review"; top.appendChild(tag); }
+          const quote = document.createElement("blockquote"); quote.className = "review-quote"; quote.textContent = "“" + rev.text + "”";
+          const author = document.createElement("div"); author.className = "review-author";
+          const nm = document.createElement("div"); nm.className = "review-name"; nm.textContent = rev.name;
+          const loc = document.createElement("div"); loc.className = "review-location"; loc.textContent = rev.location;
+          author.appendChild(nm); author.appendChild(loc);
+          card.appendChild(top); card.appendChild(quote); card.appendChild(author); grid.appendChild(card);
+        });
+      }
+
+      /* =====================================================================
+         AFRICA/NAIROBI TIME & DAY-OF-WEEK SCHEDULE HELPERS
+         ===================================================================== */
+      function getNairobiNow() {
+        const now = new Date();
+        const formatter = new Intl.DateTimeFormat("en-GB", {
+          timeZone: CONFIG.timezone, year: "numeric", month: "2-digit", day: "2-digit",
+          hour: "2-digit", minute: "2-digit", weekday: "short", hour12: false
+        });
+        const map = {};
+        formatter.formatToParts(now).forEach(function (p) { if (p.type !== "literal") map[p.type] = p.value; });
+        const dayIndexMap = { Sun: 0, Mon: 1, Tue: 2, Wed: 3, Thu: 4, Fri: 5, Sat: 6 };
+        const hour = map.hour === "24" ? "00" : map.hour;
+        return {
+          dateStr: map.year + "-" + map.month + "-" + map.day,
+          dayOfWeek: dayIndexMap[map.weekday],
+          minutesOfDay: parseInt(hour, 10) * 60 + parseInt(map.minute, 10)
+        };
+      }
+
+      function getDayOfWeekFromDateStr(dateStr) {
+        const p = dateStr.split("-").map(Number);
+        return new Date(Date.UTC(p[0], p[1] - 1, p[2], 12, 0, 0)).getUTCDay();
+      }
+
+      function parseTimeToMinutes(str) {
+        if (!/^\d{2}:\d{2}$/.test(str)) return NaN;
+        const s = str.split(":"); return parseInt(s[0], 10) * 60 + parseInt(s[1], 10);
+      }
+
+      function formatReadableDate(dateStr) {
+        const p = dateStr.split("-").map(Number);
+        return new Intl.DateTimeFormat("en-KE", { weekday: "long", day: "numeric", month: "long", year: "numeric", timeZone: "UTC" })
+          .format(new Date(Date.UTC(p[0], p[1] - 1, p[2], 12, 0, 0)));
+      }
+
+      function formatReadableTime(timeStr) {
+        const p = timeStr.split(":").map(Number);
+        const h = p[0]; const m = String(p[1]).padStart(2, "0");
+        return (h % 12 === 0 ? 12 : h % 12) + ":" + m + " " + (h >= 12 ? "PM" : "AM");
+      }
+
+      function isValidPhone(raw) {
+        const c = raw.replace(/[\s-]/g, "");
+        return /^0[17]\d{8}$/.test(c) || /^\+254[17]\d{8}$/.test(c) || /^\+\d{8,15}$/.test(c);
+      }
+
+      function initReservationForm() {
+        const form = document.getElementById("reservation-form");
+        if (!form) return;
+        const typeInput = document.getElementById("res-type");
+        const nameInput = document.getElementById("res-name");
+        const phoneInput = document.getElementById("res-phone");
+        const dateInput = document.getElementById("res-date");
+        const timeInput = document.getElementById("res-time");
+        const guestsInput = document.getElementById("res-guests");
+        const requestsInput = document.getElementById("res-requests");
+        const submitBtn = document.getElementById("res-submit-btn");
+        const resultBox = document.getElementById("reserve-result");
+        const fallbackLink = document.getElementById("reserve-fallback-link");
+
+        const fields = [
+          { el: nameInput, errId: "err-name" },
+          { el: phoneInput, errId: "err-phone" },
+          { el: dateInput, errId: "err-date" },
+          { el: timeInput, errId: "err-time" },
+          { el: guestsInput, errId: "err-guests" }
+        ];
+
+        function syncMinDate() { dateInput.min = getNairobiNow().dateStr; }
+        syncMinDate();
+
+        function clearError(f) { f.el.removeAttribute("aria-invalid"); const e = document.getElementById(f.errId); if (e) e.textContent = ""; }
+        function setError(el, id, msg) { el.setAttribute("aria-invalid", "true"); const e = document.getElementById(id); if (e) e.textContent = msg; }
+
+        fields.forEach(function (f) {
+          f.el.addEventListener("input", function () { clearError(f); });
+          f.el.addEventListener("change", function () { clearError(f); });
+        });
+
+        let cooldown = null;
+        form.addEventListener("submit", function (event) {
+          event.preventDefault();
+          syncMinDate();
+          fields.forEach(clearError);
+          if (resultBox) resultBox.hidden = true;
+
+          const nameVal = nameInput.value.trim();
+          const phoneVal = phoneInput.value.trim();
+          const dateVal = dateInput.value.trim();
+          const timeVal = timeInput.value.trim();
+          const guestsRaw = guestsInput.value.trim();
+          const requestsVal = requestsInput.value.trim() || "None";
+          const typeVal = typeInput ? typeInput.value : "Table Reservation";
+          const nairobi = getNairobiNow();
+          let firstInvalid = null;
+
+          if (nameVal.length < 2) { setError(nameInput, "err-name", "Please enter your full name (at least 2 characters)."); firstInvalid = firstInvalid || nameInput; }
+          if (!phoneVal) { setError(phoneInput, "err-phone", "Please enter your phone number."); firstInvalid = firstInvalid || phoneInput; }
+          else if (!isValidPhone(phoneVal)) { setError(phoneInput, "err-phone", "Enter a valid phone number (07..., 01..., +254..., or international + number)."); firstInvalid = firstInvalid || phoneInput; }
+
+          let validDate = false;
+          if (!dateVal || !/^\d{4}-\d{2}-\d{2}$/.test(dateVal)) { setError(dateInput, "err-date", "Please select a valid date."); firstInvalid = firstInvalid || dateInput; }
+          else if (dateVal < nairobi.dateStr) { setError(dateInput, "err-date", "Please choose today or a future date."); firstInvalid = firstInvalid || dateInput; }
+          else validDate = true;
+
+          const daySchedule = validDate ? CONFIG.schedule[getDayOfWeekFromDateStr(dateVal)] : CONFIG.schedule[nairobi.dayOfWeek];
+          const selMins = parseTimeToMinutes(timeVal);
+          if (!timeVal || Number.isNaN(selMins)) { setError(timeInput, "err-time", "Please select a time."); firstInvalid = firstInvalid || timeInput; }
+          else if (selMins < parseTimeToMinutes(daySchedule.open) || selMins > parseTimeToMinutes(daySchedule.lastBooking)) {
+            setError(timeInput, "err-time", "For that day, bookings are accepted between " + daySchedule.openLabel + " and " + daySchedule.lastLabel + ".");
+            firstInvalid = firstInvalid || timeInput;
+          } else if (validDate && dateVal === nairobi.dateStr && selMins <= nairobi.minutesOfDay) {
+            setError(timeInput, "err-time", "That time has already passed today (Kenya time). Pick a later time or another date.");
+            firstInvalid = firstInvalid || timeInput;
+          }
+
+          const gNum = Number(guestsRaw);
+          if (!guestsRaw || !/^\d+$/.test(guestsRaw) || !Number.isInteger(gNum) || gNum < 1) {
+            setError(guestsInput, "err-guests", "Enter a whole number of guests (1 to 20)."); firstInvalid = firstInvalid || guestsInput;
+          } else if (gNum > 20) {
+            setError(guestsInput, "err-guests", "Online requests support up to 20 guests. Message on WhatsApp for larger groups."); firstInvalid = firstInvalid || guestsInput;
+          }
+
+          if (firstInvalid) { firstInvalid.focus(); return; }
+
+          const message = [
+            "Hello " + CONFIG.name + "! (Preview Demo)",
+            "I would like to make a " + typeVal + ".",
+            "Name: " + nameVal,
+            "Phone: " + phoneVal,
+            "Date: " + formatReadableDate(dateVal),
+            "Time: " + formatReadableTime(timeVal),
+            "Guests: " + gNum,
+            "Special Requests: " + requestsVal,
+            "Please confirm availability. Thank you!"
+          ].join("\n");
+
+          const url = buildWhatsAppUrl(message);
+          if (fallbackLink) fallbackLink.href = url;
+          if (resultBox) resultBox.hidden = false;
+          window.open(url, "_blank", "noopener,noreferrer");
+
+          if (submitBtn) {
+            submitBtn.disabled = true;
+            if (cooldown) window.clearTimeout(cooldown);
+            cooldown = window.setTimeout(function () { submitBtn.disabled = false; }, 2200);
+          }
+        });
+      }
+
+      function initReservationQuickPicks() {
+        const dateInput = document.getElementById("res-date");
+        const timeInput = document.getElementById("res-time");
+        const guestsInput = document.getElementById("res-guests");
+        const datesWrap = document.getElementById("quick-dates");
+        const timesWrap = document.getElementById("quick-times");
+        const guestsWrap = document.getElementById("quick-guests");
+        if (!dateInput || !timeInput || !guestsInput) return;
+
+        function addDays(dateStr, days) {
+          const p = dateStr.split("-").map(Number);
+          const d = new Date(Date.UTC(p[0], p[1] - 1, p[2] + days, 12, 0, 0));
+          return d.getUTCFullYear() + "-" + String(d.getUTCMonth() + 1).padStart(2, "0") + "-" + String(d.getUTCDate()).padStart(2, "0");
+        }
+
+        function updateTimeChips() {
+          if (!timesWrap) return;
+          const nairobi = getNairobiNow();
+          timesWrap.querySelectorAll(".quick-chip").forEach(function (chip) {
+            const val = chip.getAttribute("data-value");
+            const past = dateInput.value === nairobi.dateStr && parseTimeToMinutes(val) <= nairobi.minutesOfDay;
+            chip.disabled = past;
+            chip.classList.toggle("is-active", timeInput.value === val && !past);
+          });
+        }
+
+        if (datesWrap) {
+          const today = getNairobiNow().dateStr;
+          [{ label: "Today", value: today }, { label: "Tomorrow", value: addDays(today, 1) }].forEach(function (opt) {
+            const chip = document.createElement("button"); chip.type = "button"; chip.className = "quick-chip";
+            chip.setAttribute("data-value", opt.value); chip.textContent = opt.label;
+            chip.addEventListener("click", function () {
+              dateInput.value = opt.value; dateInput.dispatchEvent(new Event("change"));
+              datesWrap.querySelectorAll(".quick-chip").forEach(function (c) { c.classList.toggle("is-active", c === chip); });
+              updateTimeChips();
+            });
+            datesWrap.appendChild(chip);
+          });
+          dateInput.addEventListener("change", updateTimeChips);
+        }
+
+        if (timesWrap) {
+          [{ label: "12:30 PM", value: "12:30" }, { label: "1:30 PM", value: "13:30" }, { label: "6:00 PM", value: "18:00" }, { label: "7:30 PM", value: "19:30" }].forEach(function (opt) {
+            const chip = document.createElement("button"); chip.type = "button"; chip.className = "quick-chip";
+            chip.setAttribute("data-value", opt.value); chip.textContent = opt.label;
+            chip.addEventListener("click", function () { if (chip.disabled) return; timeInput.value = opt.value; timeInput.dispatchEvent(new Event("change")); updateTimeChips(); });
+            timesWrap.appendChild(chip);
+          });
+          timeInput.addEventListener("change", updateTimeChips);
+          updateTimeChips();
+        }
+
+        if (guestsWrap) {
+          [2, 4, 6, 8].forEach(function (n) {
+            const chip = document.createElement("button"); chip.type = "button"; chip.className = "quick-chip";
+            chip.setAttribute("data-value", String(n)); chip.textContent = n + " guests";
+            chip.addEventListener("click", function () {
+              guestsInput.value = String(n); guestsInput.dispatchEvent(new Event("input"));
+              guestsWrap.querySelectorAll(".quick-chip").forEach(function (c) { c.classList.toggle("is-active", c === chip); });
+            });
+            guestsWrap.appendChild(chip);
+          });
+        }
+      }
+
+      function initLiveHoursStatus() {
+        const el = document.getElementById("hours-status");
+        if (!el) return;
+        const nairobi = getNairobiNow();
+        const today = CONFIG.schedule[nairobi.dayOfWeek];
+        if (!today) return;
+        if (nairobi.minutesOfDay >= parseTimeToMinutes(today.open) && nairobi.minutesOfDay < parseTimeToMinutes(today.close)) {
+          el.textContent = "Currently open (preview hours) · Closes at " + today.closeLabel + " EAT";
+          el.classList.add("is-open");
+        } else {
+          el.textContent = "Currently closed (preview hours) · Opens " + (nairobi.minutesOfDay < parseTimeToMinutes(today.open) ? "today at " + today.openLabel : "tomorrow");
+          el.classList.remove("is-open");
+        }
+      }
+
+      function initCopyButtons() {
+        document.querySelectorAll(".copy-btn").forEach(function (btn) {
+          btn.addEventListener("click", function () {
+            const target = document.getElementById(btn.getAttribute("data-copy-target"));
+            if (!target) return;
+            const text = target.textContent.trim();
+            function done() {
+              btn.textContent = "Copied"; btn.classList.add("is-copied");
+              window.setTimeout(function () { btn.textContent = "Copy"; btn.classList.remove("is-copied"); }, 1800);
+            }
+            if (navigator.clipboard && navigator.clipboard.writeText) {
+              navigator.clipboard.writeText(text).then(done).catch(function () {});
+            } else {
+              const a = document.createElement("textarea"); a.value = text; a.style.position = "fixed"; a.style.opacity = "0";
+              document.body.appendChild(a); a.select();
+              try { document.execCommand("copy"); done(); } catch (_e) {}
+              document.body.removeChild(a);
+            }
+          });
+        });
+      }
+
+      function initScrollSpy() {
+        if (!("IntersectionObserver" in window)) return;
+        const links = Array.from(document.querySelectorAll(".nav-links .nav-link"));
+        const sections = links.map(function (l) { const h = l.getAttribute("href"); return h && h.startsWith("#") ? document.querySelector(h) : null; }).filter(Boolean);
+        if (!sections.length) return;
+        const obs = new IntersectionObserver(function (entries) {
+          entries.forEach(function (entry) {
+            if (!entry.isIntersecting) return;
+            links.forEach(function (l) { l.classList.toggle("is-active", l.getAttribute("href") === "#" + entry.target.id); });
+          });
+        }, { rootMargin: "-35% 0px -55% 0px", threshold: 0 });
+        sections.forEach(function (s) { obs.observe(s); });
+      }
+
+      hydrateBusinessDetails();
+      initNavigation();
+      initExperiences();
+      initOrderExperience();
+      initReviews();
+      initReservationForm();
+      initReservationQuickPicks();
+      initLiveHoursStatus();
+      initCopyButtons();
+      initScrollSpy();
+    })();
+  </script>
+</body>
+</html>

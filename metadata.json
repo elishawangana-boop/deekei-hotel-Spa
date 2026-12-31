@@ -1,0 +1,6 @@
+{
+  "name": "Deekei Hotel & Spa",
+  "description": "Hospitality, local dining, events, and WhatsApp ordering preview website for Deekei Hotel & Spa in Mukuyu, Murang'a, Kenya.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
